@@ -1,7 +1,7 @@
 <https://sws.geonames.org/170794/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.geonames.org/ontology#Feature> .
 <https://sws.geonames.org/170794/> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://sws.geonames.org/170794/about.rdf> .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#toponymName> "Deir ez-Zor" .
-<https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#name> "Dayr az Zawr" .
+<https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#name> "Deir ez-Zor" .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "데이르에조르"@ko .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "데이르에즈조르"@ko .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Azaura" .
@@ -13,7 +13,7 @@
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Dajr ez-Zaur"@hu .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Dayr al-Zawr"@en .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Dayr al-Zor" .
-<https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#officialName> "Dayr az Zawr"@en .
+<https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Dayr az Zawr"@en .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Dayr az Zawr" .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Dayr az-Zawr"@sv .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Dayr az Zūr" .
@@ -27,7 +27,8 @@
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Deir ez Zoar" .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Deir ez Zor"@fi .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Deir ez-Zor"@de .
-<https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Deir ez-Zor"@en .
+<https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#officialName> "Deir ez-Zor"@en .
+<https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Deir ez-Zor"@es .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Deir ez-Zor"@fr .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Deir ez-Zor"@ha .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Deir ez-Zor"@id .
@@ -42,7 +43,6 @@
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Deir Zzor" .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Dêrezor"@ku .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Der Ezzor"@en .
-<https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Deyrez-Zor"@es .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Deyr əz-Zor"@az .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Deyrizor"@tr .
 <https://sws.geonames.org/170794/> <http://www.geonames.org/ontology#alternateName> "Ντέιρ αλ-Ζορ"@el .
@@ -92,4 +92,4 @@
 <https://sws.geonames.org/170794/about.rdf> <http://creativecommons.org/ns#attributionURL> <https://www.geonames.org> .
 <https://sws.geonames.org/170794/about.rdf> <http://creativecommons.org/ns#attributionName> "GeoNames"^^<https://www.w3.org/2001/XMLSchema#string> .
 <https://sws.geonames.org/170794/about.rdf> <http://purl.org/dc/terms/created> "2006-01-15"^^<https://www.w3.org/2001/XMLSchema#date> .
-<https://sws.geonames.org/170794/about.rdf> <http://purl.org/dc/terms/modified> "2026-04-14"^^<https://www.w3.org/2001/XMLSchema#date> .
+<https://sws.geonames.org/170794/about.rdf> <http://purl.org/dc/terms/modified> "2026-11-24"^^<https://www.w3.org/2001/XMLSchema#date> .
