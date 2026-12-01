@@ -15,10 +15,10 @@
 <https://n2t.net/ark:/27023/6c4b3e61dd0190e751ccad65ad03b75e> <https://colonialcollections.nl/schema#name> "Koopvrouw" .
 <https://n2t.net/ark:/27023/6c4b3e61dd0190e751ccad65ad03b75e> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/6c4b3e61dd0190e751ccad65ad03b75e> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/6c4b3e61dd0190e751ccad65ad03b75e> <https://colonialcollections.nl/schema#yearCreatedEnd> "1940"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/6c4b3e61dd0190e751ccad65ad03b75e> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/6c4b3e61dd0190e751ccad65ad03b75e> <https://colonialcollections.nl/schema#yearCreatedStart> "1925"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/6c4b3e61dd0190e751ccad65ad03b75e> <https://colonialcollections.nl/schema#yearCreatedEnd> "1940"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/6c4b3e61dd0190e751ccad65ad03b75e> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/6c4b3e61dd0190e751ccad65ad03b75e> <https://colonialcollections.nl/schema#yearCreatedStart> "1925"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/6c4c4649fe251bf82cfc1dfdaf375bb0> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/6c4c4649fe251bf82cfc1dfdaf375bb0> <https://colonialcollections.nl/schema#description> "Aerial photo survey sketch 1:100.000 Sumatra Western Islands, Japanse kaart, genummerd: 7." .
 <https://n2t.net/ark:/27023/6c4c4649fe251bf82cfc1dfdaf375bb0> <https://colonialcollections.nl/schema#identifier> "2013/05/06-4-4" .
@@ -207,8 +207,8 @@
 <https://n2t.net/ark:/27023/6c59ab82b73f0533fc12ac5b481049a8> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
 <https://n2t.net/ark:/27023/6c59ab82b73f0533fc12ac5b481049a8> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/6c59ab82b73f0533fc12ac5b481049a8> <https://colonialcollections.nl/schema#yearCreatedEnd> "1925"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/6c59ab82b73f0533fc12ac5b481049a8> <https://colonialcollections.nl/schema#yearCreatedStart> "1900"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/6c59ab82b73f0533fc12ac5b481049a8> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/6c59ab82b73f0533fc12ac5b481049a8> <https://colonialcollections.nl/schema#yearCreatedStart> "1900"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/6c5a6155e37ef177c788cb24e29af93a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/6c5a6155e37ef177c788cb24e29af93a> <https://colonialcollections.nl/schema#description> "Foto. Zwart wit. Periode 1945-1949. Militair." .
 <https://n2t.net/ark:/27023/6c5a6155e37ef177c788cb24e29af93a> <https://colonialcollections.nl/schema#identifier> "2001/03/08-1-6/153" .
@@ -301,18 +301,18 @@
 <https://n2t.net/ark:/27023/6c623c3860f46a63d0f7bf0cd883e16f> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/6c623c3860f46a63d0f7bf0cd883e16f> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/6c628801dc6775ede04fc6e4eacbe2e5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
+<https://n2t.net/ark:/27023/6c628801dc6775ede04fc6e4eacbe2e5> <https://colonialcollections.nl/schema#creator> "Koninklijke Nederlandsche Papierfabriek te Maastricht" .
 <https://n2t.net/ark:/27023/6c628801dc6775ede04fc6e4eacbe2e5> <https://colonialcollections.nl/schema#creator> "onbekend" .
 <https://n2t.net/ark:/27023/6c628801dc6775ede04fc6e4eacbe2e5> <https://colonialcollections.nl/schema#creator> "H. Kleinmann & Co, Haarlem" .
-<https://n2t.net/ark:/27023/6c628801dc6775ede04fc6e4eacbe2e5> <https://colonialcollections.nl/schema#creator> "Koninklijke Nederlandsche Papierfabriek te Maastricht" .
 <https://n2t.net/ark:/27023/6c628801dc6775ede04fc6e4eacbe2e5> <https://colonialcollections.nl/schema#description> "fotoreproductie, zwart/wit, rechthoekig, gedrukt in/op papier/karton, los in map.    Mee gedrukt is de volgende tekst:    Titel (onder foto): Het beploegen van natte rijstvelden.  Daar onder: Uitgave van het Koloniaal Museum te Haarlem  Links onder: Gedruk" .
 <https://n2t.net/ark:/27023/6c628801dc6775ede04fc6e4eacbe2e5> <https://colonialcollections.nl/schema#identifier> "S%206245-42" .
 <https://n2t.net/ark:/27023/6c628801dc6775ede04fc6e4eacbe2e5> <https://colonialcollections.nl/schema#name> "Het beploegen van natte rijstvelden" .
 <https://n2t.net/ark:/27023/6c628801dc6775ede04fc6e4eacbe2e5> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/6c628801dc6775ede04fc6e4eacbe2e5> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/6c628801dc6775ede04fc6e4eacbe2e5> <https://colonialcollections.nl/schema#yearCreatedEnd> "1896"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/6c628801dc6775ede04fc6e4eacbe2e5> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/6c628801dc6775ede04fc6e4eacbe2e5> <https://colonialcollections.nl/schema#yearCreatedStart> "1896"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/6c628801dc6775ede04fc6e4eacbe2e5> <https://colonialcollections.nl/schema#yearCreatedEnd> "1896"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/6c628801dc6775ede04fc6e4eacbe2e5> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/6c628801dc6775ede04fc6e4eacbe2e5> <https://colonialcollections.nl/schema#yearCreatedStart> "1896"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/6c62e23d94d34e9f60848d7fb1109fa8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/6c62e23d94d34e9f60848d7fb1109fa8> <https://colonialcollections.nl/schema#description> "Foto diensttijd mevrouw W.C. Kroes bij het vrouwenkorps van het KNIL (VK-KNIL)." .
 <https://n2t.net/ark:/27023/6c62e23d94d34e9f60848d7fb1109fa8> <https://colonialcollections.nl/schema#identifier> "2018/03/20-3-2/4" .
@@ -372,10 +372,10 @@
 <https://n2t.net/ark:/27023/6c65585c112b5127444e2d45c0d8c1d5> <https://colonialcollections.nl/schema#name> "Prentbriefkaart  Serie AA 7." .
 <https://n2t.net/ark:/27023/6c65585c112b5127444e2d45c0d8c1d5> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/6c65585c112b5127444e2d45c0d8c1d5> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/6c65585c112b5127444e2d45c0d8c1d5> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/6c65585c112b5127444e2d45c0d8c1d5> <https://colonialcollections.nl/schema#yearCreatedEnd> "1932"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/6c65585c112b5127444e2d45c0d8c1d5> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/6c65585c112b5127444e2d45c0d8c1d5> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/6c65585c112b5127444e2d45c0d8c1d5> <https://colonialcollections.nl/schema#yearCreatedStart> "1932"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/6c65585c112b5127444e2d45c0d8c1d5> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/6c659ea333fda4d3171ebaa185316876> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/6c659ea333fda4d3171ebaa185316876> <https://colonialcollections.nl/schema#description> "Fotonegatief, opgeborgen in pergamijnen zakje. Geen informatie op negatief.    Voorin, op lijst, folio 86, staat vermeld: 1-37 Zuidkust    Opname toont een wat kaal aandoend landschap, met op de voorgrond een boom. Bij de boom staan twee blanke vrouwen, ge" .
 <https://n2t.net/ark:/27023/6c659ea333fda4d3171ebaa185316876> <https://colonialcollections.nl/schema#identifier> "nf%201414-86" .

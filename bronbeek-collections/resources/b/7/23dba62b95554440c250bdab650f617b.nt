@@ -94,8 +94,8 @@
 <https://n2t.net/ark:/27023/06e8de959b400833e2829070e0fcec1c> <https://colonialcollections.nl/schema#yearCreatedEnd> "1920"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/06e8de959b400833e2829070e0fcec1c> <https://colonialcollections.nl/schema#yearCreatedStart> "1895"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/06e8ea529c1031f2d0a996fc4a5a9c34> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
-<https://n2t.net/ark:/27023/06e8ea529c1031f2d0a996fc4a5a9c34> <https://colonialcollections.nl/schema#creator> "Gebroeders van Straaten, Middelburg (Nederland)" .
 <https://n2t.net/ark:/27023/06e8ea529c1031f2d0a996fc4a5a9c34> <https://colonialcollections.nl/schema#creator> "F.B. Smits" .
+<https://n2t.net/ark:/27023/06e8ea529c1031f2d0a996fc4a5a9c34> <https://colonialcollections.nl/schema#creator> "Gebroeders van Straaten, Middelburg (Nederland)" .
 <https://n2t.net/ark:/27023/06e8ea529c1031f2d0a996fc4a5a9c34> <https://colonialcollections.nl/schema#description> "Prentbriefkaart met foto van Java, Nederlands-Indië. Foto van: Pasar. Tangerang." .
 <https://n2t.net/ark:/27023/06e8ea529c1031f2d0a996fc4a5a9c34> <https://colonialcollections.nl/schema#identifier> "2006/00-42-753/258" .
 <https://n2t.net/ark:/27023/06e8ea529c1031f2d0a996fc4a5a9c34> <https://colonialcollections.nl/schema#name> "Prentbriefkaart met foto van Nederlands-Indië." .
@@ -103,8 +103,8 @@
 <https://n2t.net/ark:/27023/06e8ea529c1031f2d0a996fc4a5a9c34> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
 <https://n2t.net/ark:/27023/06e8ea529c1031f2d0a996fc4a5a9c34> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/06e8ea529c1031f2d0a996fc4a5a9c34> <https://colonialcollections.nl/schema#yearCreatedEnd> "1930"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/06e8ea529c1031f2d0a996fc4a5a9c34> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/06e8ea529c1031f2d0a996fc4a5a9c34> <https://colonialcollections.nl/schema#yearCreatedStart> "1905"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/06e8ea529c1031f2d0a996fc4a5a9c34> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/06e93d7bffa1a5ee17dd27332677814c> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/06e93d7bffa1a5ee17dd27332677814c> <https://colonialcollections.nl/schema#description> "Foto portret van generaal-majoor Gerth van Wijk, borststuk, met nestel van  adjudant. In passepartout." .
 <https://n2t.net/ark:/27023/06e93d7bffa1a5ee17dd27332677814c> <https://colonialcollections.nl/schema#identifier> "2005/03/18-4-14" .
@@ -621,22 +621,22 @@
 <https://n2t.net/ark:/27023/0708a93ec70d7364ebc8b06678acbc94> <https://colonialcollections.nl/schema#identifier> "nf%201684-5" .
 <https://n2t.net/ark:/27023/0708a93ec70d7364ebc8b06678acbc94> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/0708a93ec70d7364ebc8b06678acbc94> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/0708a93ec70d7364ebc8b06678acbc94> <https://colonialcollections.nl/schema#yearCreatedEnd> "1923"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/0708a93ec70d7364ebc8b06678acbc94> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/0708a93ec70d7364ebc8b06678acbc94> <https://colonialcollections.nl/schema#yearCreatedStart> "1923"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/0708a93ec70d7364ebc8b06678acbc94> <https://colonialcollections.nl/schema#yearCreatedEnd> "1923"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/0708a93ec70d7364ebc8b06678acbc94> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/0708a93ec70d7364ebc8b06678acbc94> <https://colonialcollections.nl/schema#yearCreatedStart> "1923"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/0709855503c81d0793d6883c1a5fae96> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
-<https://n2t.net/ark:/27023/0709855503c81d0793d6883c1a5fae96> <https://colonialcollections.nl/schema#creator> "G. Kolff & Co, Batavia" .
 <https://n2t.net/ark:/27023/0709855503c81d0793d6883c1a5fae96> <https://colonialcollections.nl/schema#creator> "2e luitenant der Mariniers H.A. Wilmar" .
+<https://n2t.net/ark:/27023/0709855503c81d0793d6883c1a5fae96> <https://colonialcollections.nl/schema#creator> "G. Kolff & Co, Batavia" .
 <https://n2t.net/ark:/27023/0709855503c81d0793d6883c1a5fae96> <https://colonialcollections.nl/schema#description> "Prentbriefkaart. Foto: Voorlichtingsdienst 1e Mariniers Brigade, Luitenant H. Wilmar. \" Mariniers in Indië. Een door extremisten opgeblazen brug, kan de infanterie niet in haar opmarsch belemmeren\". Gedrukt door \"Kolff SB\"." .
 <https://n2t.net/ark:/27023/0709855503c81d0793d6883c1a5fae96> <https://colonialcollections.nl/schema#identifier> "2013/04/16-1-1/3" .
 <https://n2t.net/ark:/27023/0709855503c81d0793d6883c1a5fae96> <https://colonialcollections.nl/schema#name> "Mariniers in Indië. Een door extremisten opgeblazen brug, kan de infanterie niet in haar opmarsch belemmeren" .
 <https://n2t.net/ark:/27023/0709855503c81d0793d6883c1a5fae96> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/0709855503c81d0793d6883c1a5fae96> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/0709855503c81d0793d6883c1a5fae96> <https://colonialcollections.nl/schema#yearCreatedEnd> "1948"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/0709855503c81d0793d6883c1a5fae96> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/0709855503c81d0793d6883c1a5fae96> <https://colonialcollections.nl/schema#yearCreatedStart> "1946"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/0709855503c81d0793d6883c1a5fae96> <https://colonialcollections.nl/schema#yearCreatedEnd> "1948"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/0709855503c81d0793d6883c1a5fae96> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/0709855503c81d0793d6883c1a5fae96> <https://colonialcollections.nl/schema#yearCreatedStart> "1946"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/0709ef4a59c5c70dbe94355b5d509922> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/0709ef4a59c5c70dbe94355b5d509922> <https://colonialcollections.nl/schema#description> "Foto,z wart-wit. Diensttijd Nederlands-Indië 1946-1949." .
 <https://n2t.net/ark:/27023/0709ef4a59c5c70dbe94355b5d509922> <https://colonialcollections.nl/schema#identifier> "2016/04/27-1-41/116" .
@@ -688,10 +688,10 @@
 <https://n2t.net/ark:/27023/070ccfa7b21e65b09979818e42ac13f0> <https://colonialcollections.nl/schema#identifier> "nf%20143" .
 <https://n2t.net/ark:/27023/070ccfa7b21e65b09979818e42ac13f0> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/070ccfa7b21e65b09979818e42ac13f0> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/070ccfa7b21e65b09979818e42ac13f0> <https://colonialcollections.nl/schema#yearCreatedEnd> "1930"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/070ccfa7b21e65b09979818e42ac13f0> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/070ccfa7b21e65b09979818e42ac13f0> <https://colonialcollections.nl/schema#yearCreatedStart> "1920"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/070ccfa7b21e65b09979818e42ac13f0> <https://colonialcollections.nl/schema#yearCreatedEnd> "1930"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/070ccfa7b21e65b09979818e42ac13f0> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/070ccfa7b21e65b09979818e42ac13f0> <https://colonialcollections.nl/schema#yearCreatedStart> "1920"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/070d226aa1a4d88613f2c593d2b87d3b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/070d226aa1a4d88613f2c593d2b87d3b> <https://colonialcollections.nl/schema#description> "Foto diensttijd Jacob Karbet. 6e Genie veldcompagnie." .
 <https://n2t.net/ark:/27023/070d226aa1a4d88613f2c593d2b87d3b> <https://colonialcollections.nl/schema#identifier> "2022/03/21-2-3/128" .
@@ -709,10 +709,10 @@
 <https://n2t.net/ark:/27023/070d3c4f5bbef5ab5857ffb323cb3f25> <https://colonialcollections.nl/schema#identifier> "nf%201257" .
 <https://n2t.net/ark:/27023/070d3c4f5bbef5ab5857ffb323cb3f25> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/070d3c4f5bbef5ab5857ffb323cb3f25> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/070d3c4f5bbef5ab5857ffb323cb3f25> <https://colonialcollections.nl/schema#yearCreatedEnd> "2000"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/070d3c4f5bbef5ab5857ffb323cb3f25> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/070d3c4f5bbef5ab5857ffb323cb3f25> <https://colonialcollections.nl/schema#yearCreatedStart> "1975"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/070d3c4f5bbef5ab5857ffb323cb3f25> <https://colonialcollections.nl/schema#yearCreatedEnd> "2000"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/070d3c4f5bbef5ab5857ffb323cb3f25> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/070d3c4f5bbef5ab5857ffb323cb3f25> <https://colonialcollections.nl/schema#yearCreatedStart> "1975"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/070d858fbdc3dd6319a6d6ff35842d94> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/070d858fbdc3dd6319a6d6ff35842d94> <https://colonialcollections.nl/schema#identifier> "IFA-D-28-1_296" .
 <https://n2t.net/ark:/27023/070d858fbdc3dd6319a6d6ff35842d94> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .

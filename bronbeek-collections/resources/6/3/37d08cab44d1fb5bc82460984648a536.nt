@@ -101,13 +101,13 @@
 <https://n2t.net/ark:/27023/409e12fa6d6791670921b352cd14074b> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/409e12fa6d6791670921b352cd14074b> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/409e8a801689ebebd3fb5b116cf081aa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
-<https://n2t.net/ark:/27023/409e8a801689ebebd3fb5b116cf081aa> <https://colonialcollections.nl/schema#creator> "Disderi & Cie Paris" .
 <https://n2t.net/ark:/27023/409e8a801689ebebd3fb5b116cf081aa> <https://colonialcollections.nl/schema#creator> "C. Dikenmann a Zurich" .
-<https://n2t.net/ark:/27023/409e8a801689ebebd3fb5b116cf081aa> <https://colonialcollections.nl/schema#creator> "Ghémar Frères, Photographes du Roi Bruxelles" .
 <https://n2t.net/ark:/27023/409e8a801689ebebd3fb5b116cf081aa> <https://colonialcollections.nl/schema#creator> "Fratelli Alinari Firenze" .
-<https://n2t.net/ark:/27023/409e8a801689ebebd3fb5b116cf081aa> <https://colonialcollections.nl/schema#creator> "Ludwig Angerer" .
 <https://n2t.net/ark:/27023/409e8a801689ebebd3fb5b116cf081aa> <https://colonialcollections.nl/schema#creator> "Robert Severin" .
+<https://n2t.net/ark:/27023/409e8a801689ebebd3fb5b116cf081aa> <https://colonialcollections.nl/schema#creator> "Ludwig Angerer" .
+<https://n2t.net/ark:/27023/409e8a801689ebebd3fb5b116cf081aa> <https://colonialcollections.nl/schema#creator> "Disderi & Cie Paris" .
 <https://n2t.net/ark:/27023/409e8a801689ebebd3fb5b116cf081aa> <https://colonialcollections.nl/schema#creator> "Photographie Parisienne" .
+<https://n2t.net/ark:/27023/409e8a801689ebebd3fb5b116cf081aa> <https://colonialcollections.nl/schema#creator> "Ghémar Frères, Photographes du Roi Bruxelles" .
 <https://n2t.net/ark:/27023/409e8a801689ebebd3fb5b116cf081aa> <https://colonialcollections.nl/schema#creator> "Mayer & Pierson" .
 <https://n2t.net/ark:/27023/409e8a801689ebebd3fb5b116cf081aa> <https://colonialcollections.nl/schema#description> "Fotoalbum voor carte de visite. Groen leer met twee bronzen sluitingen, goud op snee. Bevat 26 carte de visite. Album is gemerkt: 'F.R.G. Brevette B.G.D.G.'.  Bevat aantekeningen in rode balpen.  Garibaldi  Jeronie Bonaparte  Kaiserin Elisabeth  Victor Ema" .
 <https://n2t.net/ark:/27023/409e8a801689ebebd3fb5b116cf081aa> <https://colonialcollections.nl/schema#identifier> "2025/09/09-2" .
@@ -131,10 +131,10 @@
 <https://n2t.net/ark:/27023/409f105f26b354d593ec9bfa90a9a72b> <https://colonialcollections.nl/schema#name> "Karabijn Mannlicher M.95" .
 <https://n2t.net/ark:/27023/409f105f26b354d593ec9bfa90a9a72b> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/409f105f26b354d593ec9bfa90a9a72b> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/409f105f26b354d593ec9bfa90a9a72b> <https://colonialcollections.nl/schema#yearCreatedEnd> "1914"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/409f105f26b354d593ec9bfa90a9a72b> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/409f105f26b354d593ec9bfa90a9a72b> <https://colonialcollections.nl/schema#yearCreatedStart> "1914"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/409f105f26b354d593ec9bfa90a9a72b> <https://colonialcollections.nl/schema#yearCreatedEnd> "1914"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/409f105f26b354d593ec9bfa90a9a72b> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/409f105f26b354d593ec9bfa90a9a72b> <https://colonialcollections.nl/schema#yearCreatedStart> "1914"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/409fe6e7f76962525995943767acb895> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/409fe6e7f76962525995943767acb895> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/409fe6e7f76962525995943767acb895> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
@@ -478,8 +478,8 @@
 <https://n2t.net/ark:/27023/40b7fa7a4444af6f2d77b44b26b8bc10> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/40b7fa7a4444af6f2d77b44b26b8bc10> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/40b8339e22ac91cbff04106267289a1a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
-<https://n2t.net/ark:/27023/40b8339e22ac91cbff04106267289a1a> <https://colonialcollections.nl/schema#creator> "Fototechnisch Bedrijf K.L.M." .
 <https://n2t.net/ark:/27023/40b8339e22ac91cbff04106267289a1a> <https://colonialcollections.nl/schema#creator> "Rembrandt, Amsterdam" .
+<https://n2t.net/ark:/27023/40b8339e22ac91cbff04106267289a1a> <https://colonialcollections.nl/schema#creator> "Fototechnisch Bedrijf K.L.M." .
 <https://n2t.net/ark:/27023/40b8339e22ac91cbff04106267289a1a> <https://colonialcollections.nl/schema#description> "Prentbriefkaart. 1946 Een oceaan kruiser de Douglas DC-4." .
 <https://n2t.net/ark:/27023/40b8339e22ac91cbff04106267289a1a> <https://colonialcollections.nl/schema#identifier> "2004/03/14-2-2/43" .
 <https://n2t.net/ark:/27023/40b8339e22ac91cbff04106267289a1a> <https://colonialcollections.nl/schema#name> "1946 Een oceaan kruiser de Douglas DC-4, KLM" .
@@ -561,17 +561,17 @@
 <https://n2t.net/ark:/27023/40bba63d34fe7f6c2068ef331ade6296> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/40bba63d34fe7f6c2068ef331ade6296> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/40bbfb97201480531bf3acd2c39b0d80> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
-<https://n2t.net/ark:/27023/40bbfb97201480531bf3acd2c39b0d80> <https://colonialcollections.nl/schema#creator> "Army Map Service, Washington D.C." .
 <https://n2t.net/ark:/27023/40bbfb97201480531bf3acd2c39b0d80> <https://colonialcollections.nl/schema#creator> "War Office, Geographical section" .
+<https://n2t.net/ark:/27023/40bbfb97201480531bf3acd2c39b0d80> <https://colonialcollections.nl/schema#creator> "Army Map Service, Washington D.C." .
 <https://n2t.net/ark:/27023/40bbfb97201480531bf3acd2c39b0d80> <https://colonialcollections.nl/schema#description> "Stafkaart. Kaartblad 58/XL-A Soemenep. Schaal 1:50.000    Stafkaart van Soemenep, het gebied ten oosten en ten zuiden van Soemenep, met daaraan vastgeplakt met tape de stafkaart van P. Poeteran.  Achterop de kaart staat met potlood: Kpl. Stam; 4 R PI/ 24 R" .
 <https://n2t.net/ark:/27023/40bbfb97201480531bf3acd2c39b0d80> <https://colonialcollections.nl/schema#identifier> "1994/05/04-4/1" .
 <https://n2t.net/ark:/27023/40bbfb97201480531bf3acd2c39b0d80> <https://colonialcollections.nl/schema#name> "Stafkaart Soemenep & P.Poeteran, US Army 1944" .
 <https://n2t.net/ark:/27023/40bbfb97201480531bf3acd2c39b0d80> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/40bbfb97201480531bf3acd2c39b0d80> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/40bbfb97201480531bf3acd2c39b0d80> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/40bbfb97201480531bf3acd2c39b0d80> <https://colonialcollections.nl/schema#yearCreatedEnd> "1944"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/40bbfb97201480531bf3acd2c39b0d80> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/40bbfb97201480531bf3acd2c39b0d80> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/40bbfb97201480531bf3acd2c39b0d80> <https://colonialcollections.nl/schema#yearCreatedStart> "1944"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/40bbfb97201480531bf3acd2c39b0d80> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/40bc117ee67a894ce9f133b23a208be3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/40bc117ee67a894ce9f133b23a208be3> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/40bc117ee67a894ce9f133b23a208be3> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
