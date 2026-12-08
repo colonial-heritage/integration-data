@@ -37,10 +37,10 @@
 <https://n2t.net/ark:/27023/51412dc0c85b79d0234a35a249f799e0> <https://colonialcollections.nl/schema#name> "Plaat 25. Kampong Badaq N:O zijde." .
 <https://n2t.net/ark:/27023/51412dc0c85b79d0234a35a249f799e0> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/51412dc0c85b79d0234a35a249f799e0> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/51412dc0c85b79d0234a35a249f799e0> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/51412dc0c85b79d0234a35a249f799e0> <https://colonialcollections.nl/schema#yearCreatedEnd> "1904"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/51412dc0c85b79d0234a35a249f799e0> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/51412dc0c85b79d0234a35a249f799e0> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/51412dc0c85b79d0234a35a249f799e0> <https://colonialcollections.nl/schema#yearCreatedStart> "1904"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/51412dc0c85b79d0234a35a249f799e0> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/5141a75ee12f62805ef57ed3af62db20> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/5141a75ee12f62805ef57ed3af62db20> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/5141a75ee12f62805ef57ed3af62db20> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
@@ -81,8 +81,8 @@
 <https://n2t.net/ark:/27023/5144f8714420a6a7d43a44e560255b5d> <https://colonialcollections.nl/schema#identifier> "nf%20789-27-2" .
 <https://n2t.net/ark:/27023/5144f8714420a6a7d43a44e560255b5d> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/5144f8714420a6a7d43a44e560255b5d> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/5144f8714420a6a7d43a44e560255b5d> <https://colonialcollections.nl/schema#yearCreatedEnd> "1910"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/5144f8714420a6a7d43a44e560255b5d> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/5144f8714420a6a7d43a44e560255b5d> <https://colonialcollections.nl/schema#yearCreatedEnd> "1910"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/5144f8714420a6a7d43a44e560255b5d> <https://colonialcollections.nl/schema#yearCreatedStart> "1890"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/5144f8714420a6a7d43a44e560255b5d> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/51455684eff366310b85a1955adae415> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
@@ -363,9 +363,9 @@
 <https://n2t.net/ark:/27023/51550b7b967f258bdf1908fae3375cc1> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/51550b7b967f258bdf1908fae3375cc1> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/51551dabafbd1f2f598de85ac6a207de> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
-<https://n2t.net/ark:/27023/51551dabafbd1f2f598de85ac6a207de> <https://colonialcollections.nl/schema#creator> "Rijksbureau voor kunsthistorische en ikonografische documentatie" .
 <https://n2t.net/ark:/27023/51551dabafbd1f2f598de85ac6a207de> <https://colonialcollections.nl/schema#creator> "Jan Veth" .
 <https://n2t.net/ark:/27023/51551dabafbd1f2f598de85ac6a207de> <https://colonialcollections.nl/schema#creator> "A. Frequin" .
+<https://n2t.net/ark:/27023/51551dabafbd1f2f598de85ac6a207de> <https://colonialcollections.nl/schema#creator> "Rijksbureau voor kunsthistorische en ikonografische documentatie" .
 <https://n2t.net/ark:/27023/51551dabafbd1f2f598de85ac6a207de> <https://colonialcollections.nl/schema#description> "Foto, zwart-wit. Afgebeeld is het portretschilderij van Jonkheer N.C. van Heurn. Foto afkomstig van de Rijksdienst voor Kunsthistorische Documentatie.  Portret uit de collectie van Jonkheer van Heurn te Bussum. Geschilderd door Jan Veth in 1915, afmetingen" .
 <https://n2t.net/ark:/27023/51551dabafbd1f2f598de85ac6a207de> <https://colonialcollections.nl/schema#identifier> "2000/02/21-6" .
 <https://n2t.net/ark:/27023/51551dabafbd1f2f598de85ac6a207de> <https://colonialcollections.nl/schema#name> "Foto van een geschilderd portret van jonkheer N.C. van Heurn" .

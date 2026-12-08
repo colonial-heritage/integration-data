@@ -182,9 +182,9 @@
 <https://n2t.net/ark:/27023/270cbee93929bc890717c3c57c93d770> <https://colonialcollections.nl/schema#yearCreatedEnd> "1962"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/270cbee93929bc890717c3c57c93d770> <https://colonialcollections.nl/schema#yearCreatedStart> "1950"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/270d124abd0c57499461d3c4a8b8bb9f> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
-<https://n2t.net/ark:/27023/270d124abd0c57499461d3c4a8b8bb9f> <https://colonialcollections.nl/schema#creator> "onbekend" .
 <https://n2t.net/ark:/27023/270d124abd0c57499461d3c4a8b8bb9f> <https://colonialcollections.nl/schema#creator> "Koninklijke Nederlandsche Papierfabriek te Maastricht" .
 <https://n2t.net/ark:/27023/270d124abd0c57499461d3c4a8b8bb9f> <https://colonialcollections.nl/schema#creator> "H. Kleinmann & Co, Haarlem" .
+<https://n2t.net/ark:/27023/270d124abd0c57499461d3c4a8b8bb9f> <https://colonialcollections.nl/schema#creator> "onbekend" .
 <https://n2t.net/ark:/27023/270d124abd0c57499461d3c4a8b8bb9f> <https://colonialcollections.nl/schema#description> "fotoreproductie, zwart/wit, rechthoekig, gedrukt in/op papier/karton, los in map.    Mee gedrukt is de volgende tekst:    Titel (onder foto): Spoorweghalte te Moeara-Kalaban (Staatsspoor op Sumatra)  Daaronder: Uitgave van het Koloniaal Museum te Haarlem  " .
 <https://n2t.net/ark:/27023/270d124abd0c57499461d3c4a8b8bb9f> <https://colonialcollections.nl/schema#identifier> "S%206245-31" .
 <https://n2t.net/ark:/27023/270d124abd0c57499461d3c4a8b8bb9f> <https://colonialcollections.nl/schema#name> "Spoorweghalte te Moeara-Kalaban (Staatsspoor op Sumatra)" .
@@ -412,8 +412,8 @@
 <https://n2t.net/ark:/27023/271ba973335d269e76adecce8b61a560> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
 <https://n2t.net/ark:/27023/271ba973335d269e76adecce8b61a560> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/271ba973335d269e76adecce8b61a560> <https://colonialcollections.nl/schema#yearCreatedEnd> "1925"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/271ba973335d269e76adecce8b61a560> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/271ba973335d269e76adecce8b61a560> <https://colonialcollections.nl/schema#yearCreatedStart> "1900"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/271ba973335d269e76adecce8b61a560> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/271c2d12b2ac9a39ef1490fab636f40e> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/271c2d12b2ac9a39ef1490fab636f40e> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/271c2d12b2ac9a39ef1490fab636f40e> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
@@ -626,10 +626,10 @@
 <https://n2t.net/ark:/27023/27314812bf8b57d8b6266133ce11f013> <https://colonialcollections.nl/schema#name> "Foto´s  Batavia 1946-1948" .
 <https://n2t.net/ark:/27023/27314812bf8b57d8b6266133ce11f013> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/27314812bf8b57d8b6266133ce11f013> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/27314812bf8b57d8b6266133ce11f013> <https://colonialcollections.nl/schema#yearCreatedEnd> "1948"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/27314812bf8b57d8b6266133ce11f013> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/27314812bf8b57d8b6266133ce11f013> <https://colonialcollections.nl/schema#yearCreatedStart> "1946"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/27314812bf8b57d8b6266133ce11f013> <https://colonialcollections.nl/schema#yearCreatedEnd> "1948"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/27314812bf8b57d8b6266133ce11f013> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/27314812bf8b57d8b6266133ce11f013> <https://colonialcollections.nl/schema#yearCreatedStart> "1946"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/2731ae51789091ba8f50885050e676ad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/2731ae51789091ba8f50885050e676ad> <https://colonialcollections.nl/schema#description> "Prentbriefkaart. Foto." .
 <https://n2t.net/ark:/27023/2731ae51789091ba8f50885050e676ad> <https://colonialcollections.nl/schema#identifier> "2008/04/23-3-9/38" .
@@ -711,8 +711,8 @@
 <https://n2t.net/ark:/27023/2739f579fae82b03dfe38a34a4ec24e6> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/2739f579fae82b03dfe38a34a4ec24e6> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/273a74686c317a8a160017f4ea103f2b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
-<https://n2t.net/ark:/27023/273a74686c317a8a160017f4ea103f2b> <https://colonialcollections.nl/schema#creator> "Carl Josef Kleingrothe" .
 <https://n2t.net/ark:/27023/273a74686c317a8a160017f4ea103f2b> <https://colonialcollections.nl/schema#creator> "Johann Baptist Obernetter" .
+<https://n2t.net/ark:/27023/273a74686c317a8a160017f4ea103f2b> <https://colonialcollections.nl/schema#creator> "Carl Josef Kleingrothe" .
 <https://n2t.net/ark:/27023/273a74686c317a8a160017f4ea103f2b> <https://colonialcollections.nl/schema#description> "afbeelding toont een kruispunt van wegen op de voorgrond. Men kijkt een straat in met aan beide kanten gebouwen, zo te zien allen met twee verdiepingen. Wat er aan verkeer is bestaat uit voetgangers en door paarden getrokken tweewielige voertuigen, de voor" .
 <https://n2t.net/ark:/27023/273a74686c317a8a160017f4ea103f2b> <https://colonialcollections.nl/schema#identifier> "nf%201408-100" .
 <https://n2t.net/ark:/27023/273a74686c317a8a160017f4ea103f2b> <https://colonialcollections.nl/schema#name> "Medan - Hoofdstraat Kesawan (Zuidwaarts)" .

@@ -283,10 +283,10 @@
 <https://n2t.net/ark:/27023/49c82c14afbd63dd42985fb7e7c9ad73> <https://colonialcollections.nl/schema#name> "Goenoeng Sarie Batavia" .
 <https://n2t.net/ark:/27023/49c82c14afbd63dd42985fb7e7c9ad73> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/49c82c14afbd63dd42985fb7e7c9ad73> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/49c82c14afbd63dd42985fb7e7c9ad73> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/49c82c14afbd63dd42985fb7e7c9ad73> <https://colonialcollections.nl/schema#yearCreatedEnd> "1900"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/49c82c14afbd63dd42985fb7e7c9ad73> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/49c82c14afbd63dd42985fb7e7c9ad73> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/49c82c14afbd63dd42985fb7e7c9ad73> <https://colonialcollections.nl/schema#yearCreatedStart> "1890"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/49c82c14afbd63dd42985fb7e7c9ad73> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/49c856b993d99f8615fc55832e22e7de> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/49c856b993d99f8615fc55832e22e7de> <https://colonialcollections.nl/schema#creator> "Rudy van Giffen" .
 <https://n2t.net/ark:/27023/49c856b993d99f8615fc55832e22e7de> <https://colonialcollections.nl/schema#description> "Prent (uitgeknipt) \"Annie\",  door Rudy van Giffen vervaardigd. Met scenes van periode na 1945 (militairen)." .
@@ -440,10 +440,10 @@
 <https://n2t.net/ark:/27023/49d1e068218709a94bc43fb9a8ce3cb8> <https://colonialcollections.nl/schema#identifier> "nf%201918-81" .
 <https://n2t.net/ark:/27023/49d1e068218709a94bc43fb9a8ce3cb8> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/49d1e068218709a94bc43fb9a8ce3cb8> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/49d1e068218709a94bc43fb9a8ce3cb8> <https://colonialcollections.nl/schema#yearCreatedEnd> "1930"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/49d1e068218709a94bc43fb9a8ce3cb8> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/49d1e068218709a94bc43fb9a8ce3cb8> <https://colonialcollections.nl/schema#yearCreatedStart> "1930"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/49d1e068218709a94bc43fb9a8ce3cb8> <https://colonialcollections.nl/schema#yearCreatedEnd> "1930"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/49d1e068218709a94bc43fb9a8ce3cb8> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/49d1e068218709a94bc43fb9a8ce3cb8> <https://colonialcollections.nl/schema#yearCreatedStart> "1930"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/49d1ea709f575eadca57cf7c9426ebac> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/49d1ea709f575eadca57cf7c9426ebac> <https://colonialcollections.nl/schema#description> "Tekening. Potloodtekening: Ploegende boer" .
 <https://n2t.net/ark:/27023/49d1ea709f575eadca57cf7c9426ebac> <https://colonialcollections.nl/schema#identifier> "2002/02/06-1-10/4" .
@@ -782,7 +782,7 @@
 <https://n2t.net/ark:/27023/49ebe22528ffa76f56a4a5239071bf50> <https://colonialcollections.nl/schema#name> "Monument van Pieter Erberveld" .
 <https://n2t.net/ark:/27023/49ebe22528ffa76f56a4a5239071bf50> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/49ebe22528ffa76f56a4a5239071bf50> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/49ebe22528ffa76f56a4a5239071bf50> <https://colonialcollections.nl/schema#yearCreatedEnd> "1940"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/49ebe22528ffa76f56a4a5239071bf50> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/49ebe22528ffa76f56a4a5239071bf50> <https://colonialcollections.nl/schema#yearCreatedStart> "1940"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/49ebe22528ffa76f56a4a5239071bf50> <https://colonialcollections.nl/schema#yearCreatedEnd> "1940"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/49ebe22528ffa76f56a4a5239071bf50> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/49ebe22528ffa76f56a4a5239071bf50> <https://colonialcollections.nl/schema#yearCreatedStart> "1940"^^<http://www.w3.org/2001/XMLSchema#integer> .

@@ -13,10 +13,10 @@
 <https://n2t.net/ark:/27023/f47156056aa38e0d378dcf83ddd99aef> <https://colonialcollections.nl/schema#identifier> "nf%20323-9-1" .
 <https://n2t.net/ark:/27023/f47156056aa38e0d378dcf83ddd99aef> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/f47156056aa38e0d378dcf83ddd99aef> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/f47156056aa38e0d378dcf83ddd99aef> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f47156056aa38e0d378dcf83ddd99aef> <https://colonialcollections.nl/schema#yearCreatedEnd> "1930"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/f47156056aa38e0d378dcf83ddd99aef> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/f47156056aa38e0d378dcf83ddd99aef> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f47156056aa38e0d378dcf83ddd99aef> <https://colonialcollections.nl/schema#yearCreatedStart> "1926"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/f47156056aa38e0d378dcf83ddd99aef> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f4722728eb58fb5dbbb11e6ce095d7ed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/f4722728eb58fb5dbbb11e6ce095d7ed> <https://colonialcollections.nl/schema#description> "Map met kopieën extract uit de Memorie van overgave, boek \"Brief van generaal Swieten aan generaal Knoop en verslag \"Nota betreffende het troepencommando \"Meulaboh\" omvattende de onderafdeeling Westkust van Atjeh\".  Doorslag van het verslag aanwezig onder " .
 <https://n2t.net/ark:/27023/f4722728eb58fb5dbbb11e6ce095d7ed> <https://colonialcollections.nl/schema#identifier> "2000/01/31-1-34" .
@@ -338,9 +338,9 @@
 <https://n2t.net/ark:/27023/f48a3e7df0db8dbda4a5ef8402bd180e> <https://colonialcollections.nl/schema#yearCreatedEnd> "1945"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f48a3e7df0db8dbda4a5ef8402bd180e> <https://colonialcollections.nl/schema#yearCreatedStart> "1945"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f48a64f814eb5333f88aeb80718f0d54> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
-<https://n2t.net/ark:/27023/f48a64f814eb5333f88aeb80718f0d54> <https://colonialcollections.nl/schema#creator> "Topografische Inrichting" .
-<https://n2t.net/ark:/27023/f48a64f814eb5333f88aeb80718f0d54> <https://colonialcollections.nl/schema#creator> "Raden  Soelardi" .
 <https://n2t.net/ark:/27023/f48a64f814eb5333f88aeb80718f0d54> <https://colonialcollections.nl/schema#creator> "Commissie voor de Volkslectuur" .
+<https://n2t.net/ark:/27023/f48a64f814eb5333f88aeb80718f0d54> <https://colonialcollections.nl/schema#creator> "Raden  Soelardi" .
+<https://n2t.net/ark:/27023/f48a64f814eb5333f88aeb80718f0d54> <https://colonialcollections.nl/schema#creator> "Topografische Inrichting" .
 <https://n2t.net/ark:/27023/f48a64f814eb5333f88aeb80718f0d54> <https://colonialcollections.nl/schema#description> "Prent uit de Darah Bharata: Verzameling van hoofdpersonen uit de Wajang Poerwa, Commissie voor de Volkslectuur, Batavia 1919.  37 wajang-prenten uit de Mahabaratha vertellingen." .
 <https://n2t.net/ark:/27023/f48a64f814eb5333f88aeb80718f0d54> <https://colonialcollections.nl/schema#identifier> "2011/02/16-1/10" .
 <https://n2t.net/ark:/27023/f48a64f814eb5333f88aeb80718f0d54> <https://colonialcollections.nl/schema#name> "Prent uit de Darah Bharata: Verzameling van hoofdpersonen uit de Wajang Poerwa, Commissie voor de Volkslectuur, Batavia 1919" .
@@ -651,10 +651,10 @@
 <https://n2t.net/ark:/27023/f49f4a919c9c1738eed1eaa297ce6d32> <https://colonialcollections.nl/schema#name> "Zending-station Si Kopak met hospitaal, Mentawei-Eilanden" .
 <https://n2t.net/ark:/27023/f49f4a919c9c1738eed1eaa297ce6d32> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/f49f4a919c9c1738eed1eaa297ce6d32> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/f49f4a919c9c1738eed1eaa297ce6d32> <https://colonialcollections.nl/schema#yearCreatedEnd> "1915"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f49f4a919c9c1738eed1eaa297ce6d32> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/f49f4a919c9c1738eed1eaa297ce6d32> <https://colonialcollections.nl/schema#yearCreatedStart> "1901"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/f49f4a919c9c1738eed1eaa297ce6d32> <https://colonialcollections.nl/schema#yearCreatedEnd> "1915"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f49f4a919c9c1738eed1eaa297ce6d32> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/f49f4a919c9c1738eed1eaa297ce6d32> <https://colonialcollections.nl/schema#yearCreatedStart> "1901"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f49f58a1b24971552be1accd7be2218e> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/f49f58a1b24971552be1accd7be2218e> <https://colonialcollections.nl/schema#description> "Foto, zwart-wit, diensttijd J. Grimme 1949-1951 Nederlands-Indië/Indonesië. Bandoeng." .
 <https://n2t.net/ark:/27023/f49f58a1b24971552be1accd7be2218e> <https://colonialcollections.nl/schema#identifier> "2015/12/02-2/71" .
