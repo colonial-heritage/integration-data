@@ -227,10 +227,10 @@
 <https://n2t.net/ark:/27023/df7762c123206055bfc0b45c8a939a57> <https://colonialcollections.nl/schema#identifier> "nf%20789-23" .
 <https://n2t.net/ark:/27023/df7762c123206055bfc0b45c8a939a57> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/df7762c123206055bfc0b45c8a939a57> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/df7762c123206055bfc0b45c8a939a57> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/df7762c123206055bfc0b45c8a939a57> <https://colonialcollections.nl/schema#yearCreatedEnd> "1910"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/df7762c123206055bfc0b45c8a939a57> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/df7762c123206055bfc0b45c8a939a57> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/df7762c123206055bfc0b45c8a939a57> <https://colonialcollections.nl/schema#yearCreatedStart> "1890"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/df7762c123206055bfc0b45c8a939a57> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/df7802bfa098dcdd22c5bd666a605d93> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/df7802bfa098dcdd22c5bd666a605d93> <https://colonialcollections.nl/schema#identifier> "2010/12/02-1-43602" .
 <https://n2t.net/ark:/27023/df7802bfa098dcdd22c5bd666a605d93> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
@@ -413,10 +413,10 @@
 <https://n2t.net/ark:/27023/df85ddc27a5be7088799392f4b97faea> <https://colonialcollections.nl/schema#name> "Plaat 42. Vischvijver bij Böndör Klipah." .
 <https://n2t.net/ark:/27023/df85ddc27a5be7088799392f4b97faea> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/df85ddc27a5be7088799392f4b97faea> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
-<https://n2t.net/ark:/27023/df85ddc27a5be7088799392f4b97faea> <https://colonialcollections.nl/schema#yearCreatedEnd> "1904"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/df85ddc27a5be7088799392f4b97faea> <https://colonialcollections.nl/schema#yearCreatedEnd> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://n2t.net/ark:/27023/df85ddc27a5be7088799392f4b97faea> <https://colonialcollections.nl/schema#yearCreatedStart> "1904"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/df85ddc27a5be7088799392f4b97faea> <https://colonialcollections.nl/schema#yearCreatedEnd> "1904"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/df85ddc27a5be7088799392f4b97faea> <https://colonialcollections.nl/schema#yearCreatedStart> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://n2t.net/ark:/27023/df85ddc27a5be7088799392f4b97faea> <https://colonialcollections.nl/schema#yearCreatedStart> "1904"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/df861166a1c6e7e4e1f74146064f9cf2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/df861166a1c6e7e4e1f74146064f9cf2> <https://colonialcollections.nl/schema#description> "Bajonet, zonder schede. Gemerkt \"Hackman & Co.\"." .
 <https://n2t.net/ark:/27023/df861166a1c6e7e4e1f74146064f9cf2> <https://colonialcollections.nl/schema#identifier> "2008/07/15-2-39" .
@@ -778,9 +778,9 @@
 <https://n2t.net/ark:/27023/df985e7b4fda5c26b503ba9144818055> <https://colonialcollections.nl/schema#publisher_en> "Bronbeek Museum"@en .
 <https://n2t.net/ark:/27023/df985e7b4fda5c26b503ba9144818055> <https://colonialcollections.nl/schema#publisher_nl> "Museum Bronbeek"@nl .
 <https://n2t.net/ark:/27023/df9869178336a8c953afeff159d15349> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
-<https://n2t.net/ark:/27023/df9869178336a8c953afeff159d15349> <https://colonialcollections.nl/schema#creator> "onbekend" .
-<https://n2t.net/ark:/27023/df9869178336a8c953afeff159d15349> <https://colonialcollections.nl/schema#creator> "H. Kleinmann & Co, Haarlem" .
 <https://n2t.net/ark:/27023/df9869178336a8c953afeff159d15349> <https://colonialcollections.nl/schema#creator> "Koninklijke Nederlandsche Papierfabriek te Maastricht" .
+<https://n2t.net/ark:/27023/df9869178336a8c953afeff159d15349> <https://colonialcollections.nl/schema#creator> "H. Kleinmann & Co, Haarlem" .
+<https://n2t.net/ark:/27023/df9869178336a8c953afeff159d15349> <https://colonialcollections.nl/schema#creator> "onbekend" .
 <https://n2t.net/ark:/27023/df9869178336a8c953afeff159d15349> <https://colonialcollections.nl/schema#description> "fotoreproductie, zwart/wit, rechthoekig, gedrukt in/op papier/karton, los in map.    Mee gedrukt is de volgende tekst:    Titel (onder foto): Inlandsche kapper.  Daar onder (midden tussen beide foto's): Uitgave van het Koloniaal Museum te Haarlem  Links on" .
 <https://n2t.net/ark:/27023/df9869178336a8c953afeff159d15349> <https://colonialcollections.nl/schema#identifier> "S%206245-34-1" .
 <https://n2t.net/ark:/27023/df9869178336a8c953afeff159d15349> <https://colonialcollections.nl/schema#name> "Inlandsche kapper" .
