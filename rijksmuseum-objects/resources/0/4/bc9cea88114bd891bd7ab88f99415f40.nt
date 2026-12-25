@@ -12,15 +12,15 @@
 <https://n2t.net/ark:/27023/f03ef700b1f2719cd0a71ca5df0c6516> <https://colonialcollections.nl/schema#yearCreatedEnd> "1810"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f03ef700b1f2719cd0a71ca5df0c6516> <https://colonialcollections.nl/schema#yearCreatedStart> "1810"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f0419db9c8124e7eef477e2e40ff9144> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
-<https://n2t.net/ark:/27023/f0419db9c8124e7eef477e2e40ff9144> <https://colonialcollections.nl/schema#additionalType_en> "topographical view"@en .
 <https://n2t.net/ark:/27023/f0419db9c8124e7eef477e2e40ff9144> <https://colonialcollections.nl/schema#additionalType_en> "drawing"@en .
+<https://n2t.net/ark:/27023/f0419db9c8124e7eef477e2e40ff9144> <https://colonialcollections.nl/schema#additionalType_en> "topographical view"@en .
 <https://n2t.net/ark:/27023/f0419db9c8124e7eef477e2e40ff9144> <https://colonialcollections.nl/schema#additionalType_nl> "topografische tekening"@nl .
 <https://n2t.net/ark:/27023/f0419db9c8124e7eef477e2e40ff9144> <https://colonialcollections.nl/schema#additionalType_nl> "tekening"@nl .
 <https://n2t.net/ark:/27023/f0419db9c8124e7eef477e2e40ff9144> <https://colonialcollections.nl/schema#identifier> "RP-T-1999-208" .
-<https://n2t.net/ark:/27023/f0419db9c8124e7eef477e2e40ff9144> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f0419db9c8124e7eef477e2e40ff9144> <https://colonialcollections.nl/schema#material_en> "chalk"@en .
-<https://n2t.net/ark:/27023/f0419db9c8124e7eef477e2e40ff9144> <https://colonialcollections.nl/schema#material_nl> "krijt"@nl .
+<https://n2t.net/ark:/27023/f0419db9c8124e7eef477e2e40ff9144> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f0419db9c8124e7eef477e2e40ff9144> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
+<https://n2t.net/ark:/27023/f0419db9c8124e7eef477e2e40ff9144> <https://colonialcollections.nl/schema#material_nl> "krijt"@nl .
 <https://n2t.net/ark:/27023/f0419db9c8124e7eef477e2e40ff9144> <https://colonialcollections.nl/schema#name> "Boot op het strand bij een boom, Java (?)" .
 <https://n2t.net/ark:/27023/f0419db9c8124e7eef477e2e40ff9144> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f0419db9c8124e7eef477e2e40ff9144> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
@@ -65,9 +65,9 @@
 <https://n2t.net/ark:/27023/f049d7e357c62e6e643b1b18a9e57fb9> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f049d7e357c62e6e643b1b18a9e57fb9> <https://colonialcollections.nl/schema#material_en> "watercolor (paint)"@en .
 <https://n2t.net/ark:/27023/f049d7e357c62e6e643b1b18a9e57fb9> <https://colonialcollections.nl/schema#material_en> "pencil"@en .
+<https://n2t.net/ark:/27023/f049d7e357c62e6e643b1b18a9e57fb9> <https://colonialcollections.nl/schema#material_nl> "potlood"@nl .
 <https://n2t.net/ark:/27023/f049d7e357c62e6e643b1b18a9e57fb9> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f049d7e357c62e6e643b1b18a9e57fb9> <https://colonialcollections.nl/schema#material_nl> "waterverf"@nl .
-<https://n2t.net/ark:/27023/f049d7e357c62e6e643b1b18a9e57fb9> <https://colonialcollections.nl/schema#material_nl> "potlood"@nl .
 <https://n2t.net/ark:/27023/f049d7e357c62e6e643b1b18a9e57fb9> <https://colonialcollections.nl/schema#name> "Tropische bomen" .
 <https://n2t.net/ark:/27023/f049d7e357c62e6e643b1b18a9e57fb9> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f049d7e357c62e6e643b1b18a9e57fb9> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
@@ -75,17 +75,17 @@
 <https://n2t.net/ark:/27023/f049d7e357c62e6e643b1b18a9e57fb9> <https://colonialcollections.nl/schema#yearCreatedStart> "1779"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <https://colonialcollections.nl/schema#additionalType_en> "print"@en .
-<https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <https://colonialcollections.nl/schema#additionalType_nl> "prent"@nl .
 <https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <https://colonialcollections.nl/schema#additionalType_nl> "boekillustratie"@nl .
-<https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <https://colonialcollections.nl/schema#countryCreated_en> "The Netherlands"@en .
+<https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <https://colonialcollections.nl/schema#additionalType_nl> "prent"@nl .
 <https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <https://colonialcollections.nl/schema#countryCreated_en> "United Kingdom"@en .
+<https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <https://colonialcollections.nl/schema#countryCreated_en> "The Netherlands"@en .
 <https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <https://colonialcollections.nl/schema#countryCreated_nl> "Nederland"@nl .
 <https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <https://colonialcollections.nl/schema#countryCreated_nl> "Verenigd Koninkrijk"@nl .
 <https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <https://colonialcollections.nl/schema#description> "Een naakte tot slaaf gemaakte zwarte vrouw hangt aan haar handen aan een boom. In de achtergrond twee Europese mannen en twee tot slaaf gemaakte mannen met zwepen. Rechtsboven: ''PL. XXI'.  " .
 <https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <https://colonialcollections.nl/schema#identifier> "NG-2022-31-52" .
 <https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <https://colonialcollections.nl/schema#locationCreated> "Nederland"@nl .
-<https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <https://colonialcollections.nl/schema#locationCreated> "London"@en .
 <https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <https://colonialcollections.nl/schema#locationCreated> "The Netherlands"@en .
+<https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <https://colonialcollections.nl/schema#locationCreated> "London"@en .
 <https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <https://colonialcollections.nl/schema#locationCreated> "Amsterdam"@nl .
 <https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f04ce541b99822af451011817e3799b0> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
@@ -111,19 +111,19 @@
 <https://n2t.net/ark:/27023/f04e483753a823e980905c39ea5c6bbf> <https://colonialcollections.nl/schema#yearCreatedEnd> "1702"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f04e483753a823e980905c39ea5c6bbf> <https://colonialcollections.nl/schema#yearCreatedStart> "1690"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
-<https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#additionalType_en> "scrapbook"@en .
 <https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#additionalType_en> "photograph album"@en .
-<https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#additionalType_nl> "fotoalbum"@nl .
+<https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#additionalType_en> "scrapbook"@en .
 <https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#additionalType_nl> "plakboek"@nl .
+<https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#additionalType_nl> "fotoalbum"@nl .
 <https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#description> "Fotoalbum in rode leren band. Op het voorplat rechtsonder de titel 'Reisherinneringen' in gouddruk. De schutbladen hebben een art nouveaumotief, in goud en groen. Het album bevat 18 bladen met 36 foto's. Het zijn voornamelijk stadsgezichten van Keulen en b" .
 <https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#identifier> "RP-F-F01097" .
-<https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#material_en> "leather"@en .
 <https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
+<https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
+<https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#material_nl> "leer"@nl .
 <https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
-<https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#material_nl> "leer"@nl .
 <https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
 <https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#name> "Reisalbum met foto's van Duitsland, Zwitserland, het Suezkanaal en Nederlands-Indië" .
 <https://n2t.net/ark:/27023/f054eb97b3dee3955b80a92af3dcc523> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
@@ -153,8 +153,8 @@
 <https://n2t.net/ark:/27023/f057c070ce02c546ce4f517d9c4280c4> <https://colonialcollections.nl/schema#locationCreated> "East Java" .
 <https://n2t.net/ark:/27023/f057c070ce02c546ce4f517d9c4280c4> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f057c070ce02c546ce4f517d9c4280c4> <https://colonialcollections.nl/schema#material_en> "pencil"@en .
-<https://n2t.net/ark:/27023/f057c070ce02c546ce4f517d9c4280c4> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f057c070ce02c546ce4f517d9c4280c4> <https://colonialcollections.nl/schema#material_nl> "potlood"@nl .
+<https://n2t.net/ark:/27023/f057c070ce02c546ce4f517d9c4280c4> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f057c070ce02c546ce4f517d9c4280c4> <https://colonialcollections.nl/schema#name> "Portret van de regent Raden Adipati Aria Prawira Adiningrat van Besuki, Oost-Java" .
 <https://n2t.net/ark:/27023/f057c070ce02c546ce4f517d9c4280c4> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f057c070ce02c546ce4f517d9c4280c4> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
@@ -181,12 +181,12 @@
 <https://n2t.net/ark:/27023/f05c9d3eff01cda7211805eb4ceb1717> <https://colonialcollections.nl/schema#additionalType_nl> "stereofoto"@nl .
 <https://n2t.net/ark:/27023/f05c9d3eff01cda7211805eb4ceb1717> <https://colonialcollections.nl/schema#creator> "Underwood and Underwood"@nl .
 <https://n2t.net/ark:/27023/f05c9d3eff01cda7211805eb4ceb1717> <https://colonialcollections.nl/schema#identifier> "RP-F-F09052" .
-<https://n2t.net/ark:/27023/f05c9d3eff01cda7211805eb4ceb1717> <https://colonialcollections.nl/schema#inscription> "naam, recto, gedrukt: ‘Works and Studios Sun Sculpture trade mark Arlington N.J. Littleton N.H. Washington D.C.’" .
 <https://n2t.net/ark:/27023/f05c9d3eff01cda7211805eb4ceb1717> <https://colonialcollections.nl/schema#inscription> "nummer, recto, gedrukt: ‘158’" .
-<https://n2t.net/ark:/27023/f05c9d3eff01cda7211805eb4ceb1717> <https://colonialcollections.nl/schema#inscription> "name: ‘Works and Studios Sun Sculpture trade mark Arlington N.J. Littleton N.H. Washington D.C.’" .
 <https://n2t.net/ark:/27023/f05c9d3eff01cda7211805eb4ceb1717> <https://colonialcollections.nl/schema#inscription> "number: ‘158’" .
-<https://n2t.net/ark:/27023/f05c9d3eff01cda7211805eb4ceb1717> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
+<https://n2t.net/ark:/27023/f05c9d3eff01cda7211805eb4ceb1717> <https://colonialcollections.nl/schema#inscription> "naam, recto, gedrukt: ‘Works and Studios Sun Sculpture trade mark Arlington N.J. Littleton N.H. Washington D.C.’" .
+<https://n2t.net/ark:/27023/f05c9d3eff01cda7211805eb4ceb1717> <https://colonialcollections.nl/schema#inscription> "name: ‘Works and Studios Sun Sculpture trade mark Arlington N.J. Littleton N.H. Washington D.C.’" .
 <https://n2t.net/ark:/27023/f05c9d3eff01cda7211805eb4ceb1717> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
+<https://n2t.net/ark:/27023/f05c9d3eff01cda7211805eb4ceb1717> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f05c9d3eff01cda7211805eb4ceb1717> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f05c9d3eff01cda7211805eb4ceb1717> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
 <https://n2t.net/ark:/27023/f05c9d3eff01cda7211805eb4ceb1717> <https://colonialcollections.nl/schema#name> "Biljartkamer en bar van het Bradley's Hotel in Mafeking verwoest in de Tweede Boerenoorlog" .
@@ -220,11 +220,11 @@
 <https://n2t.net/ark:/27023/f06ad4ee1ccae001956dd7a26b41fc3e> <https://colonialcollections.nl/schema#additionalType_nl> "stoel"@nl .
 <https://n2t.net/ark:/27023/f06ad4ee1ccae001956dd7a26b41fc3e> <https://colonialcollections.nl/schema#description> "Stoel van ebbenhout, met een op een los raam beklede zitting en rustend op geslingerde poten, door vier geslingerde sporten verbonden. De huizen vertonen in uitgrondingen bladmotieven. De rug heeft een onder- en brede bovendorpel, die door geslingerde colo" .
 <https://n2t.net/ark:/27023/f06ad4ee1ccae001956dd7a26b41fc3e> <https://colonialcollections.nl/schema#identifier> "BK-15303-A" .
-<https://n2t.net/ark:/27023/f06ad4ee1ccae001956dd7a26b41fc3e> <https://colonialcollections.nl/schema#material_en> "wood (plant material)"@en .
 <https://n2t.net/ark:/27023/f06ad4ee1ccae001956dd7a26b41fc3e> <https://colonialcollections.nl/schema#material_en> "ebony (wood)"@en .
 <https://n2t.net/ark:/27023/f06ad4ee1ccae001956dd7a26b41fc3e> <https://colonialcollections.nl/schema#material_en> "textile materials"@en .
-<https://n2t.net/ark:/27023/f06ad4ee1ccae001956dd7a26b41fc3e> <https://colonialcollections.nl/schema#material_nl> "textiel"@nl .
+<https://n2t.net/ark:/27023/f06ad4ee1ccae001956dd7a26b41fc3e> <https://colonialcollections.nl/schema#material_en> "wood (plant material)"@en .
 <https://n2t.net/ark:/27023/f06ad4ee1ccae001956dd7a26b41fc3e> <https://colonialcollections.nl/schema#material_nl> "ebbenhout"@nl .
+<https://n2t.net/ark:/27023/f06ad4ee1ccae001956dd7a26b41fc3e> <https://colonialcollections.nl/schema#material_nl> "textiel"@nl .
 <https://n2t.net/ark:/27023/f06ad4ee1ccae001956dd7a26b41fc3e> <https://colonialcollections.nl/schema#material_nl> "hout"@nl .
 <https://n2t.net/ark:/27023/f06ad4ee1ccae001956dd7a26b41fc3e> <https://colonialcollections.nl/schema#name> "Stoel van ebbenhout" .
 <https://n2t.net/ark:/27023/f06ad4ee1ccae001956dd7a26b41fc3e> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
@@ -234,14 +234,14 @@
 <https://n2t.net/ark:/27023/f06f25fae409c46b004773b9591dcd74> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/f06f25fae409c46b004773b9591dcd74> <https://colonialcollections.nl/schema#additionalType_en> "photograph"@en .
 <https://n2t.net/ark:/27023/f06f25fae409c46b004773b9591dcd74> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
-<https://n2t.net/ark:/27023/f06f25fae409c46b004773b9591dcd74> <https://colonialcollections.nl/schema#creator> "Eugen Klein"@en .
 <https://n2t.net/ark:/27023/f06f25fae409c46b004773b9591dcd74> <https://colonialcollections.nl/schema#creator> "Eugen Klein"@nl .
+<https://n2t.net/ark:/27023/f06f25fae409c46b004773b9591dcd74> <https://colonialcollections.nl/schema#creator> "Eugen Klein"@en .
 <https://n2t.net/ark:/27023/f06f25fae409c46b004773b9591dcd74> <https://colonialcollections.nl/schema#description> "Gezicht op het Kerkplein te Paramaribo. Onderdeel van een groep van 44 foto's van Paramaribo, Suriname en Curaçao, ca. 1900-1905, opgeplakt op kartons en voorzien van opschriften." .
 <https://n2t.net/ark:/27023/f06f25fae409c46b004773b9591dcd74> <https://colonialcollections.nl/schema#identifier> "NG-1994-32-19-1" .
-<https://n2t.net/ark:/27023/f06f25fae409c46b004773b9591dcd74> <https://colonialcollections.nl/schema#inscription> "inscription: ‘Paramaribo / Kerkplein’" .
 <https://n2t.net/ark:/27023/f06f25fae409c46b004773b9591dcd74> <https://colonialcollections.nl/schema#inscription> "opschrift, boven en onder de foto, handgeschreven: ‘Paramaribo / Kerkplein’" .
-<https://n2t.net/ark:/27023/f06f25fae409c46b004773b9591dcd74> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
+<https://n2t.net/ark:/27023/f06f25fae409c46b004773b9591dcd74> <https://colonialcollections.nl/schema#inscription> "inscription: ‘Paramaribo / Kerkplein’" .
 <https://n2t.net/ark:/27023/f06f25fae409c46b004773b9591dcd74> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
+<https://n2t.net/ark:/27023/f06f25fae409c46b004773b9591dcd74> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f06f25fae409c46b004773b9591dcd74> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f06f25fae409c46b004773b9591dcd74> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
 <https://n2t.net/ark:/27023/f06f25fae409c46b004773b9591dcd74> <https://colonialcollections.nl/schema#name> "Kerkplein" .
@@ -253,8 +253,8 @@
 <https://n2t.net/ark:/27023/f071304e5940a7f2d57c157a1b55346b> <https://colonialcollections.nl/schema#additionalType_nl> "schetsboekblad"@nl .
 <https://n2t.net/ark:/27023/f071304e5940a7f2d57c157a1b55346b> <https://colonialcollections.nl/schema#description> "Met annotaties. Transparant tussenvel na pagina 24 in schetsboek XXXIV met 24 pagina's." .
 <https://n2t.net/ark:/27023/f071304e5940a7f2d57c157a1b55346b> <https://colonialcollections.nl/schema#identifier> "RP-T-1935-115-25" .
-<https://n2t.net/ark:/27023/f071304e5940a7f2d57c157a1b55346b> <https://colonialcollections.nl/schema#inscription> "annotation: ‘[...]’" .
 <https://n2t.net/ark:/27023/f071304e5940a7f2d57c157a1b55346b> <https://colonialcollections.nl/schema#inscription> "annotatie, handgeschreven: ‘[...]’ Indische woorden." .
+<https://n2t.net/ark:/27023/f071304e5940a7f2d57c157a1b55346b> <https://colonialcollections.nl/schema#inscription> "annotation: ‘[...]’" .
 <https://n2t.net/ark:/27023/f071304e5940a7f2d57c157a1b55346b> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f071304e5940a7f2d57c157a1b55346b> <https://colonialcollections.nl/schema#material_en> "pencil"@en .
 <https://n2t.net/ark:/27023/f071304e5940a7f2d57c157a1b55346b> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
@@ -275,8 +275,8 @@
 <https://n2t.net/ark:/27023/f0720a65aa15e85a7c84b9dfe0843c6c> <https://colonialcollections.nl/schema#inscription> "annotation: ‘55. Meertje Siloe Goenoeng bij Soekaboemi’" .
 <https://n2t.net/ark:/27023/f0720a65aa15e85a7c84b9dfe0843c6c> <https://colonialcollections.nl/schema#locationCreated> "Bogor" .
 <https://n2t.net/ark:/27023/f0720a65aa15e85a7c84b9dfe0843c6c> <https://colonialcollections.nl/schema#material_en> "paper"@en .
-<https://n2t.net/ark:/27023/f0720a65aa15e85a7c84b9dfe0843c6c> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f0720a65aa15e85a7c84b9dfe0843c6c> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
+<https://n2t.net/ark:/27023/f0720a65aa15e85a7c84b9dfe0843c6c> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f0720a65aa15e85a7c84b9dfe0843c6c> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f0720a65aa15e85a7c84b9dfe0843c6c> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f0720a65aa15e85a7c84b9dfe0843c6c> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
@@ -287,8 +287,8 @@
 <https://n2t.net/ark:/27023/f0720a65aa15e85a7c84b9dfe0843c6c> <https://colonialcollections.nl/schema#yearCreatedStart> "1895"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f0741f622ce03ca29d59406d395867d9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/f0741f622ce03ca29d59406d395867d9> <https://colonialcollections.nl/schema#additionalType_en> "photograph"@en .
-<https://n2t.net/ark:/27023/f0741f622ce03ca29d59406d395867d9> <https://colonialcollections.nl/schema#additionalType_nl> "albumblad"@nl .
 <https://n2t.net/ark:/27023/f0741f622ce03ca29d59406d395867d9> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
+<https://n2t.net/ark:/27023/f0741f622ce03ca29d59406d395867d9> <https://colonialcollections.nl/schema#additionalType_nl> "albumblad"@nl .
 <https://n2t.net/ark:/27023/f0741f622ce03ca29d59406d395867d9> <https://colonialcollections.nl/schema#description> "Deze foto maakt deel uit van een album." .
 <https://n2t.net/ark:/27023/f0741f622ce03ca29d59406d395867d9> <https://colonialcollections.nl/schema#identifier> "RP-F-F01166-BC" .
 <https://n2t.net/ark:/27023/f0741f622ce03ca29d59406d395867d9> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
@@ -317,8 +317,8 @@
 <https://n2t.net/ark:/27023/f07b5555945cb21fa7947dbf457cbb9e> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
 <https://n2t.net/ark:/27023/f07b5555945cb21fa7947dbf457cbb9e> <https://colonialcollections.nl/schema#description> "De gehele kabelbrug gezien vanaf de toren aan de noordzijde van de Surinamerivier. Foto in het fotoalbum over de aanleg van de Lawaspoorweg in Suriname in de jaren 1903-1912. Onderdeel van een groep objecten afkomstig van de familie Wesenhagen in Suriname." .
 <https://n2t.net/ark:/27023/f07b5555945cb21fa7947dbf457cbb9e> <https://colonialcollections.nl/schema#identifier> "NG-2009-131-41" .
-<https://n2t.net/ark:/27023/f07b5555945cb21fa7947dbf457cbb9e> <https://colonialcollections.nl/schema#inscription> "opschrift, onder de foto, handgeschreven: ‘De kabelbrug in zijn geheel’" .
 <https://n2t.net/ark:/27023/f07b5555945cb21fa7947dbf457cbb9e> <https://colonialcollections.nl/schema#inscription> "inscription: ‘De kabelbrug in zijn geheel’" .
+<https://n2t.net/ark:/27023/f07b5555945cb21fa7947dbf457cbb9e> <https://colonialcollections.nl/schema#inscription> "opschrift, onder de foto, handgeschreven: ‘De kabelbrug in zijn geheel’" .
 <https://n2t.net/ark:/27023/f07b5555945cb21fa7947dbf457cbb9e> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
 <https://n2t.net/ark:/27023/f07b5555945cb21fa7947dbf457cbb9e> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
 <https://n2t.net/ark:/27023/f07b5555945cb21fa7947dbf457cbb9e> <https://colonialcollections.nl/schema#name> "De kabelbrug in zijn geheel" .
@@ -332,8 +332,8 @@
 <https://n2t.net/ark:/27023/f07f4445986e354839278cd667656ee8> <https://colonialcollections.nl/schema#creator> "Shibaya"@nl .
 <https://n2t.net/ark:/27023/f07f4445986e354839278cd667656ee8> <https://colonialcollections.nl/schema#description> "Een woning voor de arbeiders op de plantage Brussel, 1937. Voor de woning hurken enkele bewoners. Links de aanplant van oliepalmen en eucalyptus, rechts groeien ananas, bananenbomen en maïs. Onderdeel van het fotoalbum over de plantages Pernantian en Bruss" .
 <https://n2t.net/ark:/27023/f07f4445986e354839278cd667656ee8> <https://colonialcollections.nl/schema#identifier> "NG-1992-4-2-3-4" .
-<https://n2t.net/ark:/27023/f07f4445986e354839278cd667656ee8> <https://colonialcollections.nl/schema#inscription> "opschrift, op etiket onder de foto, typeschrift: ‘Brussel - Kolonisatiewoning. Links Eucalyptus, rechts ananas, pisang, djagoen (Reçu 17 Septembre 1937)’" .
 <https://n2t.net/ark:/27023/f07f4445986e354839278cd667656ee8> <https://colonialcollections.nl/schema#inscription> "inscription: ‘Brussel - Kolonisatiewoning. Links Eucalyptus, rechts ananas, pisang, djagoen (Reçu 17 Septembre 1937)’" .
+<https://n2t.net/ark:/27023/f07f4445986e354839278cd667656ee8> <https://colonialcollections.nl/schema#inscription> "opschrift, op etiket onder de foto, typeschrift: ‘Brussel - Kolonisatiewoning. Links Eucalyptus, rechts ananas, pisang, djagoen (Reçu 17 Septembre 1937)’" .
 <https://n2t.net/ark:/27023/f07f4445986e354839278cd667656ee8> <https://colonialcollections.nl/schema#inscription> "name: ‘Shibaya R. Prapat’" .
 <https://n2t.net/ark:/27023/f07f4445986e354839278cd667656ee8> <https://colonialcollections.nl/schema#inscription> "naam, linksonder, gepreegd: ‘Shibaya R. Prapat’" .
 <https://n2t.net/ark:/27023/f07f4445986e354839278cd667656ee8> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
@@ -350,11 +350,11 @@
 <https://n2t.net/ark:/27023/f085017326cfb0ad1dcb676aa1d176c5> <https://colonialcollections.nl/schema#countryCreated_nl> "Nederland"@nl .
 <https://n2t.net/ark:/27023/f085017326cfb0ad1dcb676aa1d176c5> <https://colonialcollections.nl/schema#description> "Portret van een man. Deze foto maakt onderdeel uit van 24 portretten van mannen, Nederlanders, Indo's en Indonesiërs, die tijdens de Tweede wereldoorlog gedwongen werden door de Japanners te werken aan de Birma en Sumatra spoorweg." .
 <https://n2t.net/ark:/27023/f085017326cfb0ad1dcb676aa1d176c5> <https://colonialcollections.nl/schema#identifier> "NG-2011-21-1" .
-<https://n2t.net/ark:/27023/f085017326cfb0ad1dcb676aa1d176c5> <https://colonialcollections.nl/schema#locationCreated> "Nederland"@nl .
 <https://n2t.net/ark:/27023/f085017326cfb0ad1dcb676aa1d176c5> <https://colonialcollections.nl/schema#locationCreated> "The Netherlands"@en .
+<https://n2t.net/ark:/27023/f085017326cfb0ad1dcb676aa1d176c5> <https://colonialcollections.nl/schema#locationCreated> "Nederland"@nl .
 <https://n2t.net/ark:/27023/f085017326cfb0ad1dcb676aa1d176c5> <https://colonialcollections.nl/schema#material_en> "baryta paper"@en .
-<https://n2t.net/ark:/27023/f085017326cfb0ad1dcb676aa1d176c5> <https://colonialcollections.nl/schema#material_nl> "barietpapier"@nl .
 <https://n2t.net/ark:/27023/f085017326cfb0ad1dcb676aa1d176c5> <https://colonialcollections.nl/schema#material_nl> "inkjetinkt"@nl .
+<https://n2t.net/ark:/27023/f085017326cfb0ad1dcb676aa1d176c5> <https://colonialcollections.nl/schema#material_nl> "barietpapier"@nl .
 <https://n2t.net/ark:/27023/f085017326cfb0ad1dcb676aa1d176c5> <https://colonialcollections.nl/schema#name> "Portret van Jos van Arcken" .
 <https://n2t.net/ark:/27023/f085017326cfb0ad1dcb676aa1d176c5> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f085017326cfb0ad1dcb676aa1d176c5> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
@@ -364,8 +364,8 @@
 <https://n2t.net/ark:/27023/f089ec017e3cb59e500a69e039effd27> <https://colonialcollections.nl/schema#additionalType_en> "bookplate"@en .
 <https://n2t.net/ark:/27023/f089ec017e3cb59e500a69e039effd27> <https://colonialcollections.nl/schema#additionalType_nl> "ex libris"@nl .
 <https://n2t.net/ark:/27023/f089ec017e3cb59e500a69e039effd27> <https://colonialcollections.nl/schema#identifier> "RP-P-2017-2490" .
-<https://n2t.net/ark:/27023/f089ec017e3cb59e500a69e039effd27> <https://colonialcollections.nl/schema#inscription> "opschrift, verso, handgeschreven: ‘S. Burzi 1943’" .
 <https://n2t.net/ark:/27023/f089ec017e3cb59e500a69e039effd27> <https://colonialcollections.nl/schema#inscription> "inscription: ‘S. Burzi 1943’" .
+<https://n2t.net/ark:/27023/f089ec017e3cb59e500a69e039effd27> <https://colonialcollections.nl/schema#inscription> "opschrift, verso, handgeschreven: ‘S. Burzi 1943’" .
 <https://n2t.net/ark:/27023/f089ec017e3cb59e500a69e039effd27> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f089ec017e3cb59e500a69e039effd27> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f089ec017e3cb59e500a69e039effd27> <https://colonialcollections.nl/schema#name> "Ex libris van Gino Sabattini" .
@@ -388,8 +388,8 @@
 <https://n2t.net/ark:/27023/f08e05a45e64b06ead178b6e9fc92526> <https://colonialcollections.nl/schema#yearCreatedEnd> "1910"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f08e05a45e64b06ead178b6e9fc92526> <https://colonialcollections.nl/schema#yearCreatedStart> "1903"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f094aba1207e4b8849996cfe73c223a2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
-<https://n2t.net/ark:/27023/f094aba1207e4b8849996cfe73c223a2> <https://colonialcollections.nl/schema#additionalType_en> "print"@en .
 <https://n2t.net/ark:/27023/f094aba1207e4b8849996cfe73c223a2> <https://colonialcollections.nl/schema#additionalType_en> "popular print"@en .
+<https://n2t.net/ark:/27023/f094aba1207e4b8849996cfe73c223a2> <https://colonialcollections.nl/schema#additionalType_en> "print"@en .
 <https://n2t.net/ark:/27023/f094aba1207e4b8849996cfe73c223a2> <https://colonialcollections.nl/schema#additionalType_nl> "prent"@nl .
 <https://n2t.net/ark:/27023/f094aba1207e4b8849996cfe73c223a2> <https://colonialcollections.nl/schema#additionalType_nl> "volksprent"@nl .
 <https://n2t.net/ark:/27023/f094aba1207e4b8849996cfe73c223a2> <https://colonialcollections.nl/schema#countryCreated_en> "The Netherlands"@en .
@@ -400,8 +400,8 @@
 <https://n2t.net/ark:/27023/f094aba1207e4b8849996cfe73c223a2> <https://colonialcollections.nl/schema#identifier> "RP-P-OB-205.321" .
 <https://n2t.net/ark:/27023/f094aba1207e4b8849996cfe73c223a2> <https://colonialcollections.nl/schema#inscription> "verzamelaarsmerk, verso, gestempeld: Lugt 2760" .
 <https://n2t.net/ark:/27023/f094aba1207e4b8849996cfe73c223a2> <https://colonialcollections.nl/schema#inscription> "collector's mark: Lugt 2760" .
-<https://n2t.net/ark:/27023/f094aba1207e4b8849996cfe73c223a2> <https://colonialcollections.nl/schema#locationCreated> "Nederland"@nl .
 <https://n2t.net/ark:/27023/f094aba1207e4b8849996cfe73c223a2> <https://colonialcollections.nl/schema#locationCreated> "The Netherlands"@en .
+<https://n2t.net/ark:/27023/f094aba1207e4b8849996cfe73c223a2> <https://colonialcollections.nl/schema#locationCreated> "Nederland"@nl .
 <https://n2t.net/ark:/27023/f094aba1207e4b8849996cfe73c223a2> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f094aba1207e4b8849996cfe73c223a2> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f094aba1207e4b8849996cfe73c223a2> <https://colonialcollections.nl/schema#name> "Java, het voornaamste eiland der Nederlandsche bezittingen in Azië. - 10,000,000 inwoners" .
@@ -414,8 +414,8 @@
 <https://n2t.net/ark:/27023/f09a93babe7ab287466ab8cfb06e3ea6> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
 <https://n2t.net/ark:/27023/f09a93babe7ab287466ab8cfb06e3ea6> <https://colonialcollections.nl/schema#description> "Groepsfoto in het huis van Dr. van Hall in de Gravenstraat: Dhr. van der Werk, Andries Boom, Freule de Jonge en Dr. van Hall. Paramaribo, oktober 1908. Onderdeel van het fotoalbum van de familie Boom-Gonggrijp in Suriname en Curaçao." .
 <https://n2t.net/ark:/27023/f09a93babe7ab287466ab8cfb06e3ea6> <https://colonialcollections.nl/schema#identifier> "NG-2009-124-23-1" .
-<https://n2t.net/ark:/27023/f09a93babe7ab287466ab8cfb06e3ea6> <https://colonialcollections.nl/schema#inscription> "opschrift, onder de foto, handgeschreven: ‘Gravenstraat. Paramaribo. October 1908 / van der Werk - A.A. Boom - Freule de Jonge - Van Hall’" .
 <https://n2t.net/ark:/27023/f09a93babe7ab287466ab8cfb06e3ea6> <https://colonialcollections.nl/schema#inscription> "inscription: ‘Gravenstraat. Paramaribo. October 1908 / van der Werk - A.A. Boom - Freule de Jonge - Van Hall’" .
+<https://n2t.net/ark:/27023/f09a93babe7ab287466ab8cfb06e3ea6> <https://colonialcollections.nl/schema#inscription> "opschrift, onder de foto, handgeschreven: ‘Gravenstraat. Paramaribo. October 1908 / van der Werk - A.A. Boom - Freule de Jonge - Van Hall’" .
 <https://n2t.net/ark:/27023/f09a93babe7ab287466ab8cfb06e3ea6> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
 <https://n2t.net/ark:/27023/f09a93babe7ab287466ab8cfb06e3ea6> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
 <https://n2t.net/ark:/27023/f09a93babe7ab287466ab8cfb06e3ea6> <https://colonialcollections.nl/schema#name> "Groepsfoto" .
@@ -441,18 +441,18 @@
 <https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#additionalType_en> "photograph"@en .
 <https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
 <https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#identifier> "RP-F-00-5342-28" .
-<https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#inscription> "number: ‘204’" .
-<https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#inscription> "inscription: ‘10. Anuradhapura.’" .
-<https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#inscription> "nummer, recto rechtsonder, afgedrukt: ‘204’" .
 <https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#inscription> "opschrift, verso linksboven, handgeschreven: ‘10. Anuradhapura.’" .
+<https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#inscription> "inscription: ‘10. Anuradhapura.’" .
+<https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#inscription> "number: ‘204’" .
+<https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#inscription> "nummer, recto rechtsonder, afgedrukt: ‘204’" .
 <https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#material_en> "paper"@en .
-<https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
+<https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
-<https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#name> "Ruins, Anuradhapura, Sri Lanka" .
 <https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#name> "Ruïne, Anuradhapura, Sri Lanka" .
+<https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#name> "Ruins, Anuradhapura, Sri Lanka" .
 <https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
 <https://n2t.net/ark:/27023/f0a0bd1eecdd0af4f20ceb76a6c86018> <https://colonialcollections.nl/schema#yearCreatedEnd> "1915"^^<http://www.w3.org/2001/XMLSchema#integer> .
@@ -478,14 +478,14 @@
 <https://n2t.net/ark:/27023/f0a5ed3c46fd2be9c4f0b6f4056df7b4> <https://colonialcollections.nl/schema#countryCreated_nl> "Nederland"@nl .
 <https://n2t.net/ark:/27023/f0a5ed3c46fd2be9c4f0b6f4056df7b4> <https://colonialcollections.nl/schema#description> "Portret van Petrus Albertus van der Parra (1714-75). Gouverneur-generaal (1761-75). Staande, ten halven lijve, aanziend. Commandostaf in de rechterhand, de linkerhand in de zij. Links een tafeltje waarop en helm staat, linksboven het familiewapen. Onderdee" .
 <https://n2t.net/ark:/27023/f0a5ed3c46fd2be9c4f0b6f4056df7b4> <https://colonialcollections.nl/schema#identifier> "SK-A-3782" .
-<https://n2t.net/ark:/27023/f0a5ed3c46fd2be9c4f0b6f4056df7b4> <https://colonialcollections.nl/schema#locationCreated> "Nederland"@nl .
 <https://n2t.net/ark:/27023/f0a5ed3c46fd2be9c4f0b6f4056df7b4> <https://colonialcollections.nl/schema#locationCreated> "The Netherlands"@en .
-<https://n2t.net/ark:/27023/f0a5ed3c46fd2be9c4f0b6f4056df7b4> <https://colonialcollections.nl/schema#material_en> "brass (alloy)"@en .
+<https://n2t.net/ark:/27023/f0a5ed3c46fd2be9c4f0b6f4056df7b4> <https://colonialcollections.nl/schema#locationCreated> "Nederland"@nl .
 <https://n2t.net/ark:/27023/f0a5ed3c46fd2be9c4f0b6f4056df7b4> <https://colonialcollections.nl/schema#material_en> "oil paint (paint)"@en .
+<https://n2t.net/ark:/27023/f0a5ed3c46fd2be9c4f0b6f4056df7b4> <https://colonialcollections.nl/schema#material_en> "brass (alloy)"@en .
 <https://n2t.net/ark:/27023/f0a5ed3c46fd2be9c4f0b6f4056df7b4> <https://colonialcollections.nl/schema#material_nl> "messing"@nl .
 <https://n2t.net/ark:/27023/f0a5ed3c46fd2be9c4f0b6f4056df7b4> <https://colonialcollections.nl/schema#material_nl> "olieverf"@nl .
-<https://n2t.net/ark:/27023/f0a5ed3c46fd2be9c4f0b6f4056df7b4> <https://colonialcollections.nl/schema#name> "Portret van gouverneur-generaal Petrus Albertus van der Parra" .
 <https://n2t.net/ark:/27023/f0a5ed3c46fd2be9c4f0b6f4056df7b4> <https://colonialcollections.nl/schema#name> "Portrait of Petrus Albertus van der Parra, Governor-General of the Dutch East India Company" .
+<https://n2t.net/ark:/27023/f0a5ed3c46fd2be9c4f0b6f4056df7b4> <https://colonialcollections.nl/schema#name> "Portret van gouverneur-generaal Petrus Albertus van der Parra" .
 <https://n2t.net/ark:/27023/f0a5ed3c46fd2be9c4f0b6f4056df7b4> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f0a5ed3c46fd2be9c4f0b6f4056df7b4> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
 <https://n2t.net/ark:/27023/f0a5ed3c46fd2be9c4f0b6f4056df7b4> <https://colonialcollections.nl/schema#yearCreatedEnd> "1762"^^<http://www.w3.org/2001/XMLSchema#integer> .
@@ -497,8 +497,8 @@
 <https://n2t.net/ark:/27023/f0a823ffe4b94f4a6b8704b960f01aae> <https://colonialcollections.nl/schema#creator> "Carl J. Kleingrothe"@nl .
 <https://n2t.net/ark:/27023/f0a823ffe4b94f4a6b8704b960f01aae> <https://colonialcollections.nl/schema#description> "Onderdeel van Album met heliogravures van Sumatra's oostkust." .
 <https://n2t.net/ark:/27023/f0a823ffe4b94f4a6b8704b960f01aae> <https://colonialcollections.nl/schema#identifier> "RP-F-AA3189-12" .
-<https://n2t.net/ark:/27023/f0a823ffe4b94f4a6b8704b960f01aae> <https://colonialcollections.nl/schema#inscription> "nummer, recto: ‘11’" .
 <https://n2t.net/ark:/27023/f0a823ffe4b94f4a6b8704b960f01aae> <https://colonialcollections.nl/schema#inscription> "number: ‘11’" .
+<https://n2t.net/ark:/27023/f0a823ffe4b94f4a6b8704b960f01aae> <https://colonialcollections.nl/schema#inscription> "nummer, recto: ‘11’" .
 <https://n2t.net/ark:/27023/f0a823ffe4b94f4a6b8704b960f01aae> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f0a823ffe4b94f4a6b8704b960f01aae> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f0a823ffe4b94f4a6b8704b960f01aae> <https://colonialcollections.nl/schema#name> "Chinese tempel in Kloempang op Sumatra" .
@@ -511,18 +511,18 @@
 <https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#additionalType_nl> "prent"@nl .
 <https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#countryCreated_en> "The Netherlands"@en .
 <https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#countryCreated_nl> "Nederland"@nl .
-<https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#creator> "Charles William Meredith van de Velde"@nl .
 <https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#creator> "Charles William Meredith van de Velde"@en .
-<https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#creator> "Paulus Lauters"@en .
 <https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#creator> "Paulus Lauters"@nl .
+<https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#creator> "Paulus Lauters"@en .
+<https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#creator> "Charles William Meredith van de Velde"@nl .
 <https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#description> "Rechtsboven genummerd: 12." .
 <https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#identifier> "RP-P-OB-40.045" .
-<https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#inscription> "label: ‘Koloniaal Instituut - Amsterdam; No. 209; Doos No. 3’" .
-<https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#inscription> "etiket, verso, geplakt: ‘Koloniaal Instituut - Amsterdam; No. 209; Doos No. 3’" .
-<https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#inscription> "stempel, verso, gestempeld: ‘Koloniaal Museum Haarlem’ Rechthoek met afgeschuinde hoeken en tekst in het midden, in blauw." .
 <https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#inscription> "verzamelaarsmerk, verso, gestempeld: Lugt 2228" .
-<https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#inscription> "stamp: ‘Koloniaal Museum Haarlem’" .
+<https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#inscription> "stempel, verso, gestempeld: ‘Koloniaal Museum Haarlem’ Rechthoek met afgeschuinde hoeken en tekst in het midden, in blauw." .
+<https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#inscription> "etiket, verso, geplakt: ‘Koloniaal Instituut - Amsterdam; No. 209; Doos No. 3’" .
+<https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#inscription> "label: ‘Koloniaal Instituut - Amsterdam; No. 209; Doos No. 3’" .
 <https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#inscription> "collector's mark: Lugt 2228" .
+<https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#inscription> "stamp: ‘Koloniaal Museum Haarlem’" .
 <https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#inscription> "inscription: ‘8; 2487-1909’" .
 <https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#inscription> "opschrift, verso, handgeschreven: ‘8; 2487-1909’" .
 <https://n2t.net/ark:/27023/f0ab49325cb8d376d5d4a7a2db9987c8> <https://colonialcollections.nl/schema#locationCreated> "Amsterdam"@nl .
@@ -553,29 +553,29 @@
 <https://n2t.net/ark:/27023/f0b9f96211e39b0b677ac51682584d8c> <https://colonialcollections.nl/schema#identifier> "RP-T-1949-680-17" .
 <https://n2t.net/ark:/27023/f0b9f96211e39b0b677ac51682584d8c> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f0b9f96211e39b0b677ac51682584d8c> <https://colonialcollections.nl/schema#material_en> "pencil"@en .
-<https://n2t.net/ark:/27023/f0b9f96211e39b0b677ac51682584d8c> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f0b9f96211e39b0b677ac51682584d8c> <https://colonialcollections.nl/schema#material_nl> "potlood"@nl .
+<https://n2t.net/ark:/27023/f0b9f96211e39b0b677ac51682584d8c> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f0b9f96211e39b0b677ac51682584d8c> <https://colonialcollections.nl/schema#name> "Serimpie" .
 <https://n2t.net/ark:/27023/f0b9f96211e39b0b677ac51682584d8c> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f0b9f96211e39b0b677ac51682584d8c> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
 <https://n2t.net/ark:/27023/f0b9f96211e39b0b677ac51682584d8c> <https://colonialcollections.nl/schema#yearCreatedEnd> "1925"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f0b9f96211e39b0b677ac51682584d8c> <https://colonialcollections.nl/schema#yearCreatedStart> "1925"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
-<https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#additionalType_en> "bookplate"@en .
 <https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#additionalType_en> "design drawing"@en .
-<https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#additionalType_nl> "ex libris"@nl .
+<https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#additionalType_en> "bookplate"@en .
 <https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#additionalType_nl> "ontwerptekening"@nl .
+<https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#additionalType_nl> "ex libris"@nl .
 <https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#countryCreated_en> "The Netherlands"@en .
 <https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#countryCreated_nl> "Nederland"@nl .
 <https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#identifier> "RP-D-1983-4-1-69" .
-<https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#locationCreated> "Nederland"@nl .
 <https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#locationCreated> "The Netherlands"@en .
+<https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#locationCreated> "Nederland"@nl .
 <https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#material_en> "pencil"@en .
 <https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#material_en> "India ink (ink)"@en .
-<https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#material_nl> "Oost-Indische inkt"@nl .
 <https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#material_nl> "potlood"@nl .
+<https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#name> "Ontwerptekening voor ex libris van G. Takens" .
 <https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f0bd6698ea1df4d0692c5b703563e4bb> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
@@ -588,8 +588,8 @@
 <https://n2t.net/ark:/27023/f0be238fced183599de586089cb6cc01> <https://colonialcollections.nl/schema#description> "Onderdeel van Herinneringsalbum met foto's van Soerabaja." .
 <https://n2t.net/ark:/27023/f0be238fced183599de586089cb6cc01> <https://colonialcollections.nl/schema#identifier> "RP-F-F01094-L" .
 <https://n2t.net/ark:/27023/f0be238fced183599de586089cb6cc01> <https://colonialcollections.nl/schema#material_en> "paper"@en .
-<https://n2t.net/ark:/27023/f0be238fced183599de586089cb6cc01> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f0be238fced183599de586089cb6cc01> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
+<https://n2t.net/ark:/27023/f0be238fced183599de586089cb6cc01> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f0be238fced183599de586089cb6cc01> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f0be238fced183599de586089cb6cc01> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f0be238fced183599de586089cb6cc01> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
@@ -604,10 +604,10 @@
 <https://n2t.net/ark:/27023/f0c11b669b9f5e5c652212d4810d1ca9> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
 <https://n2t.net/ark:/27023/f0c11b669b9f5e5c652212d4810d1ca9> <https://colonialcollections.nl/schema#description> "Albumblad met vijf foto's van de volksfeesten te Baubau (Baoe-Baoe) op Zuid-Celebes ter gelegenheid van de geboorte van prinses Beatrix in 1938, de assistent-resident Vonk in groot tenue en kinderen te paard.. Onderdeel van het fotoalbum van familie Vonk o" .
 <https://n2t.net/ark:/27023/f0c11b669b9f5e5c652212d4810d1ca9> <https://colonialcollections.nl/schema#identifier> "NG-2009-33-10" .
-<https://n2t.net/ark:/27023/f0c11b669b9f5e5c652212d4810d1ca9> <https://colonialcollections.nl/schema#inscription> "opschrift, tussen de foto's, handschrift in pen in wit: ‘H. & Dèc slaan het dansen gade / feest b/d geboorte van Prinses Beatrix’" .
 <https://n2t.net/ark:/27023/f0c11b669b9f5e5c652212d4810d1ca9> <https://colonialcollections.nl/schema#inscription> "inscription: ‘H. & Dèc slaan het dansen gade / feest b/d geboorte van Prinses Beatrix’" .
-<https://n2t.net/ark:/27023/f0c11b669b9f5e5c652212d4810d1ca9> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
+<https://n2t.net/ark:/27023/f0c11b669b9f5e5c652212d4810d1ca9> <https://colonialcollections.nl/schema#inscription> "opschrift, tussen de foto's, handschrift in pen in wit: ‘H. & Dèc slaan het dansen gade / feest b/d geboorte van Prinses Beatrix’" .
 <https://n2t.net/ark:/27023/f0c11b669b9f5e5c652212d4810d1ca9> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
+<https://n2t.net/ark:/27023/f0c11b669b9f5e5c652212d4810d1ca9> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f0c11b669b9f5e5c652212d4810d1ca9> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f0c11b669b9f5e5c652212d4810d1ca9> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
 <https://n2t.net/ark:/27023/f0c11b669b9f5e5c652212d4810d1ca9> <https://colonialcollections.nl/schema#name> "Volksfeesten bij de geboorte van Prinses Beatrix 1938" .
@@ -620,8 +620,8 @@
 <https://n2t.net/ark:/27023/f0c4b3b048bb746bb1c7c9890224c76e> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
 <https://n2t.net/ark:/27023/f0c4b3b048bb746bb1c7c9890224c76e> <https://colonialcollections.nl/schema#description> "Gezicht op huizen aan de oude winkelstraat in het dorp Njeoran. Voor de huizen loopbruggetjes van houten planken. Onderdeel van het fotoalbum aangeboden aan F.J. Wirix door het personeel van de Suikeronderneming Djatiroto in 1917." .
 <https://n2t.net/ark:/27023/f0c4b3b048bb746bb1c7c9890224c76e> <https://colonialcollections.nl/schema#identifier> "NG-1987-10-A-44" .
-<https://n2t.net/ark:/27023/f0c4b3b048bb746bb1c7c9890224c76e> <https://colonialcollections.nl/schema#inscription> "opschrift, rechtsonder, gedrukt: ‘KAMPONG NJEORAN OUDE WINKELSTRAAT’" .
 <https://n2t.net/ark:/27023/f0c4b3b048bb746bb1c7c9890224c76e> <https://colonialcollections.nl/schema#inscription> "inscription: ‘KAMPONG NJEORAN OUDE WINKELSTRAAT’" .
+<https://n2t.net/ark:/27023/f0c4b3b048bb746bb1c7c9890224c76e> <https://colonialcollections.nl/schema#inscription> "opschrift, rechtsonder, gedrukt: ‘KAMPONG NJEORAN OUDE WINKELSTRAAT’" .
 <https://n2t.net/ark:/27023/f0c4b3b048bb746bb1c7c9890224c76e> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
 <https://n2t.net/ark:/27023/f0c4b3b048bb746bb1c7c9890224c76e> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
 <https://n2t.net/ark:/27023/f0c4b3b048bb746bb1c7c9890224c76e> <https://colonialcollections.nl/schema#name> "Kampong Njeoran oude winkelstraat" .
@@ -634,8 +634,8 @@
 <https://n2t.net/ark:/27023/f0c5d10912dfba17c61cbe89b22e5223> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
 <https://n2t.net/ark:/27023/f0c5d10912dfba17c61cbe89b22e5223> <https://colonialcollections.nl/schema#description> "Straatgezicht met het gebouw van het bureau en drukkerij van de Deli Courant te Medan. Onderdeel van een groep van 49 losse zwart-wit foto's van verschillend formaat over de uitgeverij en drukkerij van de krant Deli Courant in Medan in de periode 1885-1947" .
 <https://n2t.net/ark:/27023/f0c5d10912dfba17c61cbe89b22e5223> <https://colonialcollections.nl/schema#identifier> "NG-1990-14-46" .
-<https://n2t.net/ark:/27023/f0c5d10912dfba17c61cbe89b22e5223> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f0c5d10912dfba17c61cbe89b22e5223> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
+<https://n2t.net/ark:/27023/f0c5d10912dfba17c61cbe89b22e5223> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f0c5d10912dfba17c61cbe89b22e5223> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f0c5d10912dfba17c61cbe89b22e5223> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
 <https://n2t.net/ark:/27023/f0c5d10912dfba17c61cbe89b22e5223> <https://colonialcollections.nl/schema#name> "Bureau en drukkerij van de Deli Courant te Medan" .
@@ -666,12 +666,12 @@
 <https://n2t.net/ark:/27023/f0ce28e96f85f7a033b42bbdeda2eca0> <https://colonialcollections.nl/schema#creator> "J.G. de la Croix"@nl .
 <https://n2t.net/ark:/27023/f0ce28e96f85f7a033b42bbdeda2eca0> <https://colonialcollections.nl/schema#description> "Twee Surinaamse mannen flankeren een wapen samengesteld uit de wapens van Amsterdam, de WIC en de familie Sommelsdijck. Fragment van een rijkversierde rand rondom een kaart van Suriname." .
 <https://n2t.net/ark:/27023/f0ce28e96f85f7a033b42bbdeda2eca0> <https://colonialcollections.nl/schema#identifier> "RP-P-2017-1652" .
-<https://n2t.net/ark:/27023/f0ce28e96f85f7a033b42bbdeda2eca0> <https://colonialcollections.nl/schema#inscription> "opschrift, opgeplakt stuk papier recto linksboven, handgeschreven in bruine inkt: ‘s d.’" .
-<https://n2t.net/ark:/27023/f0ce28e96f85f7a033b42bbdeda2eca0> <https://colonialcollections.nl/schema#inscription> "verzamelaarsmerk, verso, gestempeld: Lugt 2228" .
 <https://n2t.net/ark:/27023/f0ce28e96f85f7a033b42bbdeda2eca0> <https://colonialcollections.nl/schema#inscription> "inscription: ‘s d.’" .
+<https://n2t.net/ark:/27023/f0ce28e96f85f7a033b42bbdeda2eca0> <https://colonialcollections.nl/schema#inscription> "verzamelaarsmerk, verso, gestempeld: Lugt 2228" .
+<https://n2t.net/ark:/27023/f0ce28e96f85f7a033b42bbdeda2eca0> <https://colonialcollections.nl/schema#inscription> "opschrift, opgeplakt stuk papier recto linksboven, handgeschreven in bruine inkt: ‘s d.’" .
 <https://n2t.net/ark:/27023/f0ce28e96f85f7a033b42bbdeda2eca0> <https://colonialcollections.nl/schema#inscription> "collector's mark: Lugt 2228" .
-<https://n2t.net/ark:/27023/f0ce28e96f85f7a033b42bbdeda2eca0> <https://colonialcollections.nl/schema#locationCreated> "Nederland"@nl .
 <https://n2t.net/ark:/27023/f0ce28e96f85f7a033b42bbdeda2eca0> <https://colonialcollections.nl/schema#locationCreated> "The Netherlands"@en .
+<https://n2t.net/ark:/27023/f0ce28e96f85f7a033b42bbdeda2eca0> <https://colonialcollections.nl/schema#locationCreated> "Nederland"@nl .
 <https://n2t.net/ark:/27023/f0ce28e96f85f7a033b42bbdeda2eca0> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f0ce28e96f85f7a033b42bbdeda2eca0> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f0ce28e96f85f7a033b42bbdeda2eca0> <https://colonialcollections.nl/schema#name> "Deel van de rand van een kaart van Suriname" .
@@ -721,10 +721,10 @@
 <https://n2t.net/ark:/27023/f0d7816d74a9625e00ae7b4f7751720a> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
 <https://n2t.net/ark:/27023/f0d7816d74a9625e00ae7b4f7751720a> <https://colonialcollections.nl/schema#description> "Sleepboot 'Jacobus' met geladen onderlosser. Genummerd: 210. Onderdeel van de groep van losse foto's over de aanleg van de haven Belawan aan de kust voor Medan, Sumatra 1921-1922." .
 <https://n2t.net/ark:/27023/f0d7816d74a9625e00ae7b4f7751720a> <https://colonialcollections.nl/schema#identifier> "NG-1992-7-90" .
-<https://n2t.net/ark:/27023/f0d7816d74a9625e00ae7b4f7751720a> <https://colonialcollections.nl/schema#inscription> "opschrift, verso, typeschrift: ‘No. 210 Sleepboot Jacobus met geladen onderlosser’" .
-<https://n2t.net/ark:/27023/f0d7816d74a9625e00ae7b4f7751720a> <https://colonialcollections.nl/schema#inscription> "datum, rechtsonder, handschrift: ‘25/9-22’" .
 <https://n2t.net/ark:/27023/f0d7816d74a9625e00ae7b4f7751720a> <https://colonialcollections.nl/schema#inscription> "inscription: ‘No. 210 Sleepboot Jacobus met geladen onderlosser’" .
 <https://n2t.net/ark:/27023/f0d7816d74a9625e00ae7b4f7751720a> <https://colonialcollections.nl/schema#inscription> "date: ‘25/9-22’" .
+<https://n2t.net/ark:/27023/f0d7816d74a9625e00ae7b4f7751720a> <https://colonialcollections.nl/schema#inscription> "opschrift, verso, typeschrift: ‘No. 210 Sleepboot Jacobus met geladen onderlosser’" .
+<https://n2t.net/ark:/27023/f0d7816d74a9625e00ae7b4f7751720a> <https://colonialcollections.nl/schema#inscription> "datum, rechtsonder, handschrift: ‘25/9-22’" .
 <https://n2t.net/ark:/27023/f0d7816d74a9625e00ae7b4f7751720a> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
 <https://n2t.net/ark:/27023/f0d7816d74a9625e00ae7b4f7751720a> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
 <https://n2t.net/ark:/27023/f0d7816d74a9625e00ae7b4f7751720a> <https://colonialcollections.nl/schema#name> "Sleepboot Jacobus met geladen onderlosser" .
@@ -734,8 +734,8 @@
 <https://n2t.net/ark:/27023/f0d7816d74a9625e00ae7b4f7751720a> <https://colonialcollections.nl/schema#yearCreatedStart> "1922"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f0d8a76fa29e4b299ca47741c8c6464b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/f0d8a76fa29e4b299ca47741c8c6464b> <https://colonialcollections.nl/schema#additionalType_en> "print"@en .
-<https://n2t.net/ark:/27023/f0d8a76fa29e4b299ca47741c8c6464b> <https://colonialcollections.nl/schema#additionalType_nl> "prent"@nl .
 <https://n2t.net/ark:/27023/f0d8a76fa29e4b299ca47741c8c6464b> <https://colonialcollections.nl/schema#additionalType_nl> "nieuwsprent"@nl .
+<https://n2t.net/ark:/27023/f0d8a76fa29e4b299ca47741c8c6464b> <https://colonialcollections.nl/schema#additionalType_nl> "prent"@nl .
 <https://n2t.net/ark:/27023/f0d8a76fa29e4b299ca47741c8c6464b> <https://colonialcollections.nl/schema#description> "Gezicht op een ruimte met een groot gezelschap waaronder Jacob van Neck en zijn bemanning die aanzitten aan een tafel met eten; links op de voorgrond geven mannen een demonstratiegevecht met zwaarden en schilden; door de deur is het schip van Van Neck te z" .
 <https://n2t.net/ark:/27023/f0d8a76fa29e4b299ca47741c8c6464b> <https://colonialcollections.nl/schema#identifier> "RP-P-OB-75.415" .
 <https://n2t.net/ark:/27023/f0d8a76fa29e4b299ca47741c8c6464b> <https://colonialcollections.nl/schema#material_en> "paper"@en .
@@ -750,11 +750,11 @@
 <https://n2t.net/ark:/27023/f0da3f3d068ef0a8deb6ea1e0e68330e> <https://colonialcollections.nl/schema#additionalType_nl> "tekening"@nl .
 <https://n2t.net/ark:/27023/f0da3f3d068ef0a8deb6ea1e0e68330e> <https://colonialcollections.nl/schema#identifier> "RP-T-FM-74" .
 <https://n2t.net/ark:/27023/f0da3f3d068ef0a8deb6ea1e0e68330e> <https://colonialcollections.nl/schema#material_en> "paper"@en .
-<https://n2t.net/ark:/27023/f0da3f3d068ef0a8deb6ea1e0e68330e> <https://colonialcollections.nl/schema#material_en> "ink"@en .
 <https://n2t.net/ark:/27023/f0da3f3d068ef0a8deb6ea1e0e68330e> <https://colonialcollections.nl/schema#material_en> "chalk"@en .
-<https://n2t.net/ark:/27023/f0da3f3d068ef0a8deb6ea1e0e68330e> <https://colonialcollections.nl/schema#material_nl> "krijt"@nl .
+<https://n2t.net/ark:/27023/f0da3f3d068ef0a8deb6ea1e0e68330e> <https://colonialcollections.nl/schema#material_en> "ink"@en .
 <https://n2t.net/ark:/27023/f0da3f3d068ef0a8deb6ea1e0e68330e> <https://colonialcollections.nl/schema#material_nl> "inkt"@nl .
 <https://n2t.net/ark:/27023/f0da3f3d068ef0a8deb6ea1e0e68330e> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
+<https://n2t.net/ark:/27023/f0da3f3d068ef0a8deb6ea1e0e68330e> <https://colonialcollections.nl/schema#material_nl> "krijt"@nl .
 <https://n2t.net/ark:/27023/f0da3f3d068ef0a8deb6ea1e0e68330e> <https://colonialcollections.nl/schema#name> "Het Gouverneurshuis te Batavia" .
 <https://n2t.net/ark:/27023/f0da3f3d068ef0a8deb6ea1e0e68330e> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f0da3f3d068ef0a8deb6ea1e0e68330e> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
@@ -762,18 +762,18 @@
 <https://n2t.net/ark:/27023/f0da3f3d068ef0a8deb6ea1e0e68330e> <https://colonialcollections.nl/schema#yearCreatedStart> "1761"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#additionalType_en> "photograph"@en .
-<https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#additionalType_nl> "albumblad"@nl .
 <https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
+<https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#additionalType_nl> "albumblad"@nl .
 <https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#creator> "I. Asada"@en .
 <https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#creator> "I. Asada"@nl .
 <https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#description> "Blad met vier foto's van rubberbomen op Leidong West en van stormschade op Kanopan Oeloe, mei 1936-augustus 1937. Onderdeel van het fotoalbum over de plantages Leidong West en Kanopan Oeloe van de Cultuur Maatschappij Leidong West op Sumatra in de jaren 19" .
 <https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#identifier> "NG-1992-4-3-24" .
-<https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#inscription> "opschrift, etiketten onder de foto's, typeschrift" .
 <https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#inscription> "name: ‘I. Asada Kisaran O.K.S.’" .
 <https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#inscription> "naam, links of rechts onder, gepreegd: ‘I. Asada Kisaran O.K.S.’" .
+<https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#inscription> "opschrift, etiketten onder de foto's, typeschrift" .
 <https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#inscription> "inscription" .
-<https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
+<https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
 <https://n2t.net/ark:/27023/f0de423d3400635c701a89b5bec082db> <https://colonialcollections.nl/schema#name> "Rubberbomen op Leidong West en stormschade op Kanopan Oeloe, 1936-1937" .
@@ -786,12 +786,12 @@
 <https://n2t.net/ark:/27023/f0e441a643674b549371002e3d2a9bb3> <https://colonialcollections.nl/schema#additionalType_nl> "stereofoto"@nl .
 <https://n2t.net/ark:/27023/f0e441a643674b549371002e3d2a9bb3> <https://colonialcollections.nl/schema#creator> "Underwood and Underwood"@nl .
 <https://n2t.net/ark:/27023/f0e441a643674b549371002e3d2a9bb3> <https://colonialcollections.nl/schema#identifier> "RP-F-F09088" .
-<https://n2t.net/ark:/27023/f0e441a643674b549371002e3d2a9bb3> <https://colonialcollections.nl/schema#inscription> "naam, recto, gedrukt: ‘Works and Studios Sun Sculpture trade mark Arlington N.J. Littleton N.H. Washington D.C.’" .
 <https://n2t.net/ark:/27023/f0e441a643674b549371002e3d2a9bb3> <https://colonialcollections.nl/schema#inscription> "number: ‘194’" .
-<https://n2t.net/ark:/27023/f0e441a643674b549371002e3d2a9bb3> <https://colonialcollections.nl/schema#inscription> "name: ‘Works and Studios Sun Sculpture trade mark Arlington N.J. Littleton N.H. Washington D.C.’" .
+<https://n2t.net/ark:/27023/f0e441a643674b549371002e3d2a9bb3> <https://colonialcollections.nl/schema#inscription> "naam, recto, gedrukt: ‘Works and Studios Sun Sculpture trade mark Arlington N.J. Littleton N.H. Washington D.C.’" .
 <https://n2t.net/ark:/27023/f0e441a643674b549371002e3d2a9bb3> <https://colonialcollections.nl/schema#inscription> "nummer, recto, gedrukt: ‘194’" .
-<https://n2t.net/ark:/27023/f0e441a643674b549371002e3d2a9bb3> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
+<https://n2t.net/ark:/27023/f0e441a643674b549371002e3d2a9bb3> <https://colonialcollections.nl/schema#inscription> "name: ‘Works and Studios Sun Sculpture trade mark Arlington N.J. Littleton N.H. Washington D.C.’" .
 <https://n2t.net/ark:/27023/f0e441a643674b549371002e3d2a9bb3> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
+<https://n2t.net/ark:/27023/f0e441a643674b549371002e3d2a9bb3> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f0e441a643674b549371002e3d2a9bb3> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f0e441a643674b549371002e3d2a9bb3> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
 <https://n2t.net/ark:/27023/f0e441a643674b549371002e3d2a9bb3> <https://colonialcollections.nl/schema#name> "Oorlogsmonument ter nagedachtenis van een slag tijdens de Tweede Boerenoorlog in Zuid-Afrika" .
@@ -804,8 +804,8 @@
 <https://n2t.net/ark:/27023/f0e7c460b082042eaa91de2a52afcbfa> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
 <https://n2t.net/ark:/27023/f0e7c460b082042eaa91de2a52afcbfa> <https://colonialcollections.nl/schema#description> "Vier vrouwen zittend op de trap van het plantagehuis op Clevia. Onderaan Maria Gonggrijp met Sacha Croese, bovenaan twee oudere vrouwen. Onderdeel van het fotoalbum over de familie Gonggrijp op de plantages Clevia en Morgenstond in Suriname rond 1910." .
 <https://n2t.net/ark:/27023/f0e7c460b082042eaa91de2a52afcbfa> <https://colonialcollections.nl/schema#identifier> "NG-2009-125-17" .
-<https://n2t.net/ark:/27023/f0e7c460b082042eaa91de2a52afcbfa> <https://colonialcollections.nl/schema#inscription> "inscription: ‘Pl. Clevia / Poppie en Sacha Croese onder aan de trap’" .
 <https://n2t.net/ark:/27023/f0e7c460b082042eaa91de2a52afcbfa> <https://colonialcollections.nl/schema#inscription> "opschrift, boven en onder de foto, handgeschreven: ‘Pl. Clevia / Poppie en Sacha Croese onder aan de trap’" .
+<https://n2t.net/ark:/27023/f0e7c460b082042eaa91de2a52afcbfa> <https://colonialcollections.nl/schema#inscription> "inscription: ‘Pl. Clevia / Poppie en Sacha Croese onder aan de trap’" .
 <https://n2t.net/ark:/27023/f0e7c460b082042eaa91de2a52afcbfa> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
 <https://n2t.net/ark:/27023/f0e7c460b082042eaa91de2a52afcbfa> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
 <https://n2t.net/ark:/27023/f0e7c460b082042eaa91de2a52afcbfa> <https://colonialcollections.nl/schema#name> "Maria Gonggrijp met vriendinnen op de trap" .
@@ -845,12 +845,12 @@
 <https://n2t.net/ark:/27023/f0ee4a85a33bb7da52dec8e303de690a> <https://colonialcollections.nl/schema#additionalType_en> "photomechanical print"@en .
 <https://n2t.net/ark:/27023/f0ee4a85a33bb7da52dec8e303de690a> <https://colonialcollections.nl/schema#additionalType_nl> "fotomechanische afdruk"@nl .
 <https://n2t.net/ark:/27023/f0ee4a85a33bb7da52dec8e303de690a> <https://colonialcollections.nl/schema#additionalType_nl> "prentbriefkaart"@nl .
-<https://n2t.net/ark:/27023/f0ee4a85a33bb7da52dec8e303de690a> <https://colonialcollections.nl/schema#creator> "onbekend"@nl .
 <https://n2t.net/ark:/27023/f0ee4a85a33bb7da52dec8e303de690a> <https://colonialcollections.nl/schema#creator> "unknown"@en .
+<https://n2t.net/ark:/27023/f0ee4a85a33bb7da52dec8e303de690a> <https://colonialcollections.nl/schema#creator> "onbekend"@nl .
 <https://n2t.net/ark:/27023/f0ee4a85a33bb7da52dec8e303de690a> <https://colonialcollections.nl/schema#identifier> "RP-F-00-24113" .
-<https://n2t.net/ark:/27023/f0ee4a85a33bb7da52dec8e303de690a> <https://colonialcollections.nl/schema#inscription> "postzegel, verso, geplakt" .
-<https://n2t.net/ark:/27023/f0ee4a85a33bb7da52dec8e303de690a> <https://colonialcollections.nl/schema#inscription> "poststempel, verso, gestempeld" .
 <https://n2t.net/ark:/27023/f0ee4a85a33bb7da52dec8e303de690a> <https://colonialcollections.nl/schema#inscription> "postage stamp" .
+<https://n2t.net/ark:/27023/f0ee4a85a33bb7da52dec8e303de690a> <https://colonialcollections.nl/schema#inscription> "poststempel, verso, gestempeld" .
+<https://n2t.net/ark:/27023/f0ee4a85a33bb7da52dec8e303de690a> <https://colonialcollections.nl/schema#inscription> "postzegel, verso, geplakt" .
 <https://n2t.net/ark:/27023/f0ee4a85a33bb7da52dec8e303de690a> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f0ee4a85a33bb7da52dec8e303de690a> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f0ee4a85a33bb7da52dec8e303de690a> <https://colonialcollections.nl/schema#name> "Stadsgezicht Paramaribo Visverkoper op de Onoverdekte Markt aan de Waterkant." .
@@ -859,14 +859,14 @@
 <https://n2t.net/ark:/27023/f0ee4a85a33bb7da52dec8e303de690a> <https://colonialcollections.nl/schema#yearCreatedEnd> "1962"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f0ee4a85a33bb7da52dec8e303de690a> <https://colonialcollections.nl/schema#yearCreatedStart> "1958"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f0f1b48b265069244b83e5e7f2dc737c> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
-<https://n2t.net/ark:/27023/f0f1b48b265069244b83e5e7f2dc737c> <https://colonialcollections.nl/schema#additionalType_en> "print"@en .
 <https://n2t.net/ark:/27023/f0f1b48b265069244b83e5e7f2dc737c> <https://colonialcollections.nl/schema#additionalType_en> "bookplate"@en .
-<https://n2t.net/ark:/27023/f0f1b48b265069244b83e5e7f2dc737c> <https://colonialcollections.nl/schema#additionalType_nl> "prent"@nl .
+<https://n2t.net/ark:/27023/f0f1b48b265069244b83e5e7f2dc737c> <https://colonialcollections.nl/schema#additionalType_en> "print"@en .
 <https://n2t.net/ark:/27023/f0f1b48b265069244b83e5e7f2dc737c> <https://colonialcollections.nl/schema#additionalType_nl> "ex libris"@nl .
+<https://n2t.net/ark:/27023/f0f1b48b265069244b83e5e7f2dc737c> <https://colonialcollections.nl/schema#additionalType_nl> "prent"@nl .
 <https://n2t.net/ark:/27023/f0f1b48b265069244b83e5e7f2dc737c> <https://colonialcollections.nl/schema#description> "Een bloemenvaas met daarop de tekst 'uit de boekerij'." .
 <https://n2t.net/ark:/27023/f0f1b48b265069244b83e5e7f2dc737c> <https://colonialcollections.nl/schema#identifier> "RP-P-1969-273" .
-<https://n2t.net/ark:/27023/f0f1b48b265069244b83e5e7f2dc737c> <https://colonialcollections.nl/schema#inscription> "verzamelaarsmerk, verso, gestempeld: Lugt 2228" .
 <https://n2t.net/ark:/27023/f0f1b48b265069244b83e5e7f2dc737c> <https://colonialcollections.nl/schema#inscription> "collector's mark: Lugt 2228" .
+<https://n2t.net/ark:/27023/f0f1b48b265069244b83e5e7f2dc737c> <https://colonialcollections.nl/schema#inscription> "verzamelaarsmerk, verso, gestempeld: Lugt 2228" .
 <https://n2t.net/ark:/27023/f0f1b48b265069244b83e5e7f2dc737c> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f0f1b48b265069244b83e5e7f2dc737c> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f0f1b48b265069244b83e5e7f2dc737c> <https://colonialcollections.nl/schema#name> "Ex libris van de Johannes Henoch Neethling verzameling ondergebracht bij Victoria College in Stellenbosch" .
@@ -876,14 +876,14 @@
 <https://n2t.net/ark:/27023/f0f1b48b265069244b83e5e7f2dc737c> <https://colonialcollections.nl/schema#yearCreatedStart> "1909"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f0f816bf00ef45b89159b422b26ca254> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/f0f816bf00ef45b89159b422b26ca254> <https://colonialcollections.nl/schema#additionalType_en> "photograph"@en .
-<https://n2t.net/ark:/27023/f0f816bf00ef45b89159b422b26ca254> <https://colonialcollections.nl/schema#additionalType_nl> "albumblad"@nl .
 <https://n2t.net/ark:/27023/f0f816bf00ef45b89159b422b26ca254> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
+<https://n2t.net/ark:/27023/f0f816bf00ef45b89159b422b26ca254> <https://colonialcollections.nl/schema#additionalType_nl> "albumblad"@nl .
 <https://n2t.net/ark:/27023/f0f816bf00ef45b89159b422b26ca254> <https://colonialcollections.nl/schema#description> "Onderdeel van reisalbum met foto's van bedrijvigheid en bezienswaardigheden op Sumatra en Java en van de reis naar en van Nederlands-Indië." .
 <https://n2t.net/ark:/27023/f0f816bf00ef45b89159b422b26ca254> <https://colonialcollections.nl/schema#identifier> "RP-F-F01149-HS" .
-<https://n2t.net/ark:/27023/f0f816bf00ef45b89159b422b26ca254> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
 <https://n2t.net/ark:/27023/f0f816bf00ef45b89159b422b26ca254> <https://colonialcollections.nl/schema#material_en> "paper"@en .
-<https://n2t.net/ark:/27023/f0f816bf00ef45b89159b422b26ca254> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
+<https://n2t.net/ark:/27023/f0f816bf00ef45b89159b422b26ca254> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
 <https://n2t.net/ark:/27023/f0f816bf00ef45b89159b422b26ca254> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
+<https://n2t.net/ark:/27023/f0f816bf00ef45b89159b422b26ca254> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
 <https://n2t.net/ark:/27023/f0f816bf00ef45b89159b422b26ca254> <https://colonialcollections.nl/schema#name> "Meer van Bengadit bij Garut in Preanger" .
 <https://n2t.net/ark:/27023/f0f816bf00ef45b89159b422b26ca254> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f0f816bf00ef45b89159b422b26ca254> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
@@ -954,8 +954,8 @@
 <https://n2t.net/ark:/27023/f0ff9178a5e2958f0f8ec44877404a88> <https://colonialcollections.nl/schema#yearCreatedStart> "1949"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f106509a03f26adbf6d529f59d336751> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/f106509a03f26adbf6d529f59d336751> <https://colonialcollections.nl/schema#additionalType_en> "drawing"@en .
-<https://n2t.net/ark:/27023/f106509a03f26adbf6d529f59d336751> <https://colonialcollections.nl/schema#additionalType_nl> "albumblad"@nl .
 <https://n2t.net/ark:/27023/f106509a03f26adbf6d529f59d336751> <https://colonialcollections.nl/schema#additionalType_nl> "tekening"@nl .
+<https://n2t.net/ark:/27023/f106509a03f26adbf6d529f59d336751> <https://colonialcollections.nl/schema#additionalType_nl> "albumblad"@nl .
 <https://n2t.net/ark:/27023/f106509a03f26adbf6d529f59d336751> <https://colonialcollections.nl/schema#description> "Tekening maakt deel uit van een album." .
 <https://n2t.net/ark:/27023/f106509a03f26adbf6d529f59d336751> <https://colonialcollections.nl/schema#identifier> "RP-T-00-467-32" .
 <https://n2t.net/ark:/27023/f106509a03f26adbf6d529f59d336751> <https://colonialcollections.nl/schema#inscription> "opschrift, recto opzetvet, handgeschreven: ‘Gezicht op den berg Geger Poeloes van Tjiliing Distr: [...]’" .
@@ -963,9 +963,9 @@
 <https://n2t.net/ark:/27023/f106509a03f26adbf6d529f59d336751> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f106509a03f26adbf6d529f59d336751> <https://colonialcollections.nl/schema#material_en> "chalk"@en .
 <https://n2t.net/ark:/27023/f106509a03f26adbf6d529f59d336751> <https://colonialcollections.nl/schema#material_en> "pencil"@en .
-<https://n2t.net/ark:/27023/f106509a03f26adbf6d529f59d336751> <https://colonialcollections.nl/schema#material_nl> "krijt"@nl .
 <https://n2t.net/ark:/27023/f106509a03f26adbf6d529f59d336751> <https://colonialcollections.nl/schema#material_nl> "potlood"@nl .
 <https://n2t.net/ark:/27023/f106509a03f26adbf6d529f59d336751> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
+<https://n2t.net/ark:/27023/f106509a03f26adbf6d529f59d336751> <https://colonialcollections.nl/schema#material_nl> "krijt"@nl .
 <https://n2t.net/ark:/27023/f106509a03f26adbf6d529f59d336751> <https://colonialcollections.nl/schema#name> "Gezicht op een Nederlandse nederzetting te Cililin" .
 <https://n2t.net/ark:/27023/f106509a03f26adbf6d529f59d336751> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f106509a03f26adbf6d529f59d336751> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
@@ -986,12 +986,12 @@
 <https://n2t.net/ark:/27023/f109b7d2912d505f56d3beca5d515e64> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/f109b7d2912d505f56d3beca5d515e64> <https://colonialcollections.nl/schema#additionalType_en> "photograph"@en .
 <https://n2t.net/ark:/27023/f109b7d2912d505f56d3beca5d515e64> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
-<https://n2t.net/ark:/27023/f109b7d2912d505f56d3beca5d515e64> <https://colonialcollections.nl/schema#creator> "Onnes Kurkdjian"@nl .
 <https://n2t.net/ark:/27023/f109b7d2912d505f56d3beca5d515e64> <https://colonialcollections.nl/schema#creator> "Onnes Kurkdjian"@en .
+<https://n2t.net/ark:/27023/f109b7d2912d505f56d3beca5d515e64> <https://colonialcollections.nl/schema#creator> "Onnes Kurkdjian"@nl .
 <https://n2t.net/ark:/27023/f109b7d2912d505f56d3beca5d515e64> <https://colonialcollections.nl/schema#description> "Onderdeel van Reisalbum met veertig foto's van Nederlands-Indië." .
 <https://n2t.net/ark:/27023/f109b7d2912d505f56d3beca5d515e64> <https://colonialcollections.nl/schema#identifier> "RP-F-F01069-R" .
-<https://n2t.net/ark:/27023/f109b7d2912d505f56d3beca5d515e64> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
 <https://n2t.net/ark:/27023/f109b7d2912d505f56d3beca5d515e64> <https://colonialcollections.nl/schema#material_en> "paper"@en .
+<https://n2t.net/ark:/27023/f109b7d2912d505f56d3beca5d515e64> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
 <https://n2t.net/ark:/27023/f109b7d2912d505f56d3beca5d515e64> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f109b7d2912d505f56d3beca5d515e64> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
 <https://n2t.net/ark:/27023/f109b7d2912d505f56d3beca5d515e64> <https://colonialcollections.nl/schema#name> "Indonesische jongens in kostuums dansen met krissen in de hand" .
@@ -1009,8 +1009,8 @@
 <https://n2t.net/ark:/27023/f118480dfa4c148af56c05e7aaa769db> <https://colonialcollections.nl/schema#creator> "Jan Frederik Christiaan Reckleben"@en .
 <https://n2t.net/ark:/27023/f118480dfa4c148af56c05e7aaa769db> <https://colonialcollections.nl/schema#description> "Prins Maurits ontvangt in zijn legertent tijdens het beleg van Grave de afgezanten van de sultan van Atjeh op Sumatra,  4 september 1602." .
 <https://n2t.net/ark:/27023/f118480dfa4c148af56c05e7aaa769db> <https://colonialcollections.nl/schema#identifier> "RP-P-OB-80.630" .
-<https://n2t.net/ark:/27023/f118480dfa4c148af56c05e7aaa769db> <https://colonialcollections.nl/schema#locationCreated> "Nederland"@nl .
 <https://n2t.net/ark:/27023/f118480dfa4c148af56c05e7aaa769db> <https://colonialcollections.nl/schema#locationCreated> "The Netherlands"@en .
+<https://n2t.net/ark:/27023/f118480dfa4c148af56c05e7aaa769db> <https://colonialcollections.nl/schema#locationCreated> "Nederland"@nl .
 <https://n2t.net/ark:/27023/f118480dfa4c148af56c05e7aaa769db> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f118480dfa4c148af56c05e7aaa769db> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f118480dfa4c148af56c05e7aaa769db> <https://colonialcollections.nl/schema#name> "Maurits ontvangt tijdens het beleg van Grave de afgezanten van de sultan van Atjeh, 1602" .
@@ -1020,13 +1020,13 @@
 <https://n2t.net/ark:/27023/f118480dfa4c148af56c05e7aaa769db> <https://colonialcollections.nl/schema#yearCreatedStart> "1855"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f11a1ef7c4d5e0073f09879469586984> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/f11a1ef7c4d5e0073f09879469586984> <https://colonialcollections.nl/schema#additionalType_en> "photograph"@en .
-<https://n2t.net/ark:/27023/f11a1ef7c4d5e0073f09879469586984> <https://colonialcollections.nl/schema#additionalType_nl> "albumblad"@nl .
 <https://n2t.net/ark:/27023/f11a1ef7c4d5e0073f09879469586984> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
+<https://n2t.net/ark:/27023/f11a1ef7c4d5e0073f09879469586984> <https://colonialcollections.nl/schema#additionalType_nl> "albumblad"@nl .
 <https://n2t.net/ark:/27023/f11a1ef7c4d5e0073f09879469586984> <https://colonialcollections.nl/schema#creator> "Woodbury & Page"@nl .
 <https://n2t.net/ark:/27023/f11a1ef7c4d5e0073f09879469586984> <https://colonialcollections.nl/schema#description> "Storten van aarde met stortkarren op de verhoogde spoordam bij Kedoeng Djattie. Albumblad met opgeplakte foto, onderdeel van het fotoalbum over de aanleg van de spoorlijn Semarang - Kedoeng Djattie (Kedungjati) op Java in 1865." .
 <https://n2t.net/ark:/27023/f11a1ef7c4d5e0073f09879469586984> <https://colonialcollections.nl/schema#identifier> "NG-1991-20-20" .
-<https://n2t.net/ark:/27023/f11a1ef7c4d5e0073f09879469586984> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f11a1ef7c4d5e0073f09879469586984> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
+<https://n2t.net/ark:/27023/f11a1ef7c4d5e0073f09879469586984> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f11a1ef7c4d5e0073f09879469586984> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f11a1ef7c4d5e0073f09879469586984> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
 <https://n2t.net/ark:/27023/f11a1ef7c4d5e0073f09879469586984> <https://colonialcollections.nl/schema#name> "Hooge dam tusschen Kedoeng Djattie / en de diepe ingraving waar de grond met stortkarren wordt vervoerd / 2e gedeelte der 1e Sectie." .
@@ -1041,10 +1041,10 @@
 <https://n2t.net/ark:/27023/f11acb6b4d106384d2fcd998ee01f388> <https://colonialcollections.nl/schema#description> "Kinderschilderij van een bommenwerper in de lucht tijdens de luchtaanval op Jogyakarta aan het begin van de tweede politionele actie in de ochtend van 19 december 1948." .
 <https://n2t.net/ark:/27023/f11acb6b4d106384d2fcd998ee01f388> <https://colonialcollections.nl/schema#description> "Kinderschilderij van een bommenwerper in de lucht tijdens de luchtaanval op Jogyakarta aan het begin van de tweede militaire actie in de ochtend van 19 december 1948." .
 <https://n2t.net/ark:/27023/f11acb6b4d106384d2fcd998ee01f388> <https://colonialcollections.nl/schema#identifier> "NG-1998-7-6" .
-<https://n2t.net/ark:/27023/f11acb6b4d106384d2fcd998ee01f388> <https://colonialcollections.nl/schema#material_en> "watercolor (paint)"@en .
 <https://n2t.net/ark:/27023/f11acb6b4d106384d2fcd998ee01f388> <https://colonialcollections.nl/schema#material_en> "hardboard"@en .
-<https://n2t.net/ark:/27023/f11acb6b4d106384d2fcd998ee01f388> <https://colonialcollections.nl/schema#material_nl> "hardboard"@nl .
+<https://n2t.net/ark:/27023/f11acb6b4d106384d2fcd998ee01f388> <https://colonialcollections.nl/schema#material_en> "watercolor (paint)"@en .
 <https://n2t.net/ark:/27023/f11acb6b4d106384d2fcd998ee01f388> <https://colonialcollections.nl/schema#material_nl> "waterverf"@nl .
+<https://n2t.net/ark:/27023/f11acb6b4d106384d2fcd998ee01f388> <https://colonialcollections.nl/schema#material_nl> "hardboard"@nl .
 <https://n2t.net/ark:/27023/f11acb6b4d106384d2fcd998ee01f388> <https://colonialcollections.nl/schema#name> "The spray of bullets" .
 <https://n2t.net/ark:/27023/f11acb6b4d106384d2fcd998ee01f388> <https://colonialcollections.nl/schema#name> "Het uitstrooien van bommen" .
 <https://n2t.net/ark:/27023/f11acb6b4d106384d2fcd998ee01f388> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
@@ -1061,8 +1061,8 @@
 <https://n2t.net/ark:/27023/f11beb3a4813151ee62ff358bef360dc> <https://colonialcollections.nl/schema#inscription> "inscription: ‘Gevangenis te Soeng ei kiat’" .
 <https://n2t.net/ark:/27023/f11beb3a4813151ee62ff358bef360dc> <https://colonialcollections.nl/schema#inscription> "opschrift, verso, handgeschreven: ‘Gevangenis te Soeng ei kiat’" .
 <https://n2t.net/ark:/27023/f11beb3a4813151ee62ff358bef360dc> <https://colonialcollections.nl/schema#locationCreated> "Bangka Island" .
-<https://n2t.net/ark:/27023/f11beb3a4813151ee62ff358bef360dc> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f11beb3a4813151ee62ff358bef360dc> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
+<https://n2t.net/ark:/27023/f11beb3a4813151ee62ff358bef360dc> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f11beb3a4813151ee62ff358bef360dc> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f11beb3a4813151ee62ff358bef360dc> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
 <https://n2t.net/ark:/27023/f11beb3a4813151ee62ff358bef360dc> <https://colonialcollections.nl/schema#name> "Gevangenis te Soengeiliat" .
@@ -1072,14 +1072,14 @@
 <https://n2t.net/ark:/27023/f11beb3a4813151ee62ff358bef360dc> <https://colonialcollections.nl/schema#yearCreatedStart> "1900"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f11bf1e6acafb02339ae1d670b8b482b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/f11bf1e6acafb02339ae1d670b8b482b> <https://colonialcollections.nl/schema#additionalType_nl> "aquarel"@nl .
-<https://n2t.net/ark:/27023/f11bf1e6acafb02339ae1d670b8b482b> <https://colonialcollections.nl/schema#creator> "J.D. van Herwaarden"@en .
 <https://n2t.net/ark:/27023/f11bf1e6acafb02339ae1d670b8b482b> <https://colonialcollections.nl/schema#creator> "J.D. van Herwaarden"@nl .
+<https://n2t.net/ark:/27023/f11bf1e6acafb02339ae1d670b8b482b> <https://colonialcollections.nl/schema#creator> "J.D. van Herwaarden"@en .
 <https://n2t.net/ark:/27023/f11bf1e6acafb02339ae1d670b8b482b> <https://colonialcollections.nl/schema#description> "Waterkant van Paramaribo kort na de brand van 1821. Een deel van de huizen is weer opgebouwd. Op de voorgrond een groep figuren en krokodil ontleend aan Stedman." .
 <https://n2t.net/ark:/27023/f11bf1e6acafb02339ae1d670b8b482b> <https://colonialcollections.nl/schema#identifier> "NG-2013-22-23" .
-<https://n2t.net/ark:/27023/f11bf1e6acafb02339ae1d670b8b482b> <https://colonialcollections.nl/schema#inscription> "signatuur, linksonder: ‘J.D. van Herwaarden fecit 1823.gezicht van de Eerste Barriere op de Stad Paramaribo, linksonder gesigneerd: J.D. van Herwaarden fecit 1823.’" .
-<https://n2t.net/ark:/27023/f11bf1e6acafb02339ae1d670b8b482b> <https://colonialcollections.nl/schema#inscription> "onderschrift, onder: ‘gezicht van de Eerste Barriere op de Stad Paramaribo,’" .
 <https://n2t.net/ark:/27023/f11bf1e6acafb02339ae1d670b8b482b> <https://colonialcollections.nl/schema#inscription> "caption: ‘gezicht van de Eerste Barriere op de Stad Paramaribo,’" .
 <https://n2t.net/ark:/27023/f11bf1e6acafb02339ae1d670b8b482b> <https://colonialcollections.nl/schema#inscription> "signature: ‘J.D. van Herwaarden fecit 1823.gezicht van de Eerste Barriere op de Stad Paramaribo, linksonder gesigneerd: J.D. van Herwaarden fecit 1823.’" .
+<https://n2t.net/ark:/27023/f11bf1e6acafb02339ae1d670b8b482b> <https://colonialcollections.nl/schema#inscription> "signatuur, linksonder: ‘J.D. van Herwaarden fecit 1823.gezicht van de Eerste Barriere op de Stad Paramaribo, linksonder gesigneerd: J.D. van Herwaarden fecit 1823.’" .
+<https://n2t.net/ark:/27023/f11bf1e6acafb02339ae1d670b8b482b> <https://colonialcollections.nl/schema#inscription> "onderschrift, onder: ‘gezicht van de Eerste Barriere op de Stad Paramaribo,’" .
 <https://n2t.net/ark:/27023/f11bf1e6acafb02339ae1d670b8b482b> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f11bf1e6acafb02339ae1d670b8b482b> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f11bf1e6acafb02339ae1d670b8b482b> <https://colonialcollections.nl/schema#name> "Waterkant van Paramaribo kort na de brand van 1821" .
@@ -1103,16 +1103,16 @@
 <https://n2t.net/ark:/27023/f11c481c4f4254fe6786192e7aa9485c> <https://colonialcollections.nl/schema#yearCreatedStart> "1779"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#additionalType_en> "photograph"@en .
-<https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#additionalType_nl> "albumblad"@nl .
 <https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
+<https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#additionalType_nl> "albumblad"@nl .
 <https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#creator> "D.H. Buys"@nl .
 <https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#creator> "D.H. Buys"@en .
 <https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#description> "Albumblad met een foto van het stalen skelet van de theefabriek Kertamanah ten zuiden van Bandoeng, in aanbouw in 1934. Onderdeel van een fotoalbum met foto's van machines en constructies van de N.V. Machinefabriek Braat te Soerabaja, Soekaboemi en Tegal u" .
 <https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#identifier> "NG-2002-84-G-21" .
-<https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#inscription> "naam, rechtsonder, gepreegd: ‘D.H. Buys Bandoeng’" .
 <https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#inscription> "name: ‘D.H. Buys Bandoeng’" .
-<https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
+<https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#inscription> "naam, rechtsonder, gepreegd: ‘D.H. Buys Bandoeng’" .
 <https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
+<https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
 <https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#name> "Skeletbouw" .
@@ -1121,15 +1121,15 @@
 <https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#yearCreatedEnd> "1934"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f11c7b8fd14395c123b17afec231ce65> <https://colonialcollections.nl/schema#yearCreatedStart> "1934"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f11d5611bd8cd7b22d7f7a2810a0b258> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
-<https://n2t.net/ark:/27023/f11d5611bd8cd7b22d7f7a2810a0b258> <https://colonialcollections.nl/schema#additionalType_en> "bookplate"@en .
 <https://n2t.net/ark:/27023/f11d5611bd8cd7b22d7f7a2810a0b258> <https://colonialcollections.nl/schema#additionalType_en> "photomechanical print"@en .
+<https://n2t.net/ark:/27023/f11d5611bd8cd7b22d7f7a2810a0b258> <https://colonialcollections.nl/schema#additionalType_en> "bookplate"@en .
 <https://n2t.net/ark:/27023/f11d5611bd8cd7b22d7f7a2810a0b258> <https://colonialcollections.nl/schema#additionalType_nl> "fotomechanische afdruk"@nl .
 <https://n2t.net/ark:/27023/f11d5611bd8cd7b22d7f7a2810a0b258> <https://colonialcollections.nl/schema#additionalType_nl> "ex libris"@nl .
 <https://n2t.net/ark:/27023/f11d5611bd8cd7b22d7f7a2810a0b258> <https://colonialcollections.nl/schema#creator> "Armando Baldinelli"@nl .
 <https://n2t.net/ark:/27023/f11d5611bd8cd7b22d7f7a2810a0b258> <https://colonialcollections.nl/schema#creator> "Armando Baldinelli"@en .
 <https://n2t.net/ark:/27023/f11d5611bd8cd7b22d7f7a2810a0b258> <https://colonialcollections.nl/schema#identifier> "RP-P-2017-2431" .
-<https://n2t.net/ark:/27023/f11d5611bd8cd7b22d7f7a2810a0b258> <https://colonialcollections.nl/schema#inscription> "workshop stamp: ‘Armando Baldinelli - Bologna - 1936’" .
 <https://n2t.net/ark:/27023/f11d5611bd8cd7b22d7f7a2810a0b258> <https://colonialcollections.nl/schema#inscription> "atelierstempel, verso, gestempeld: ‘Armando Baldinelli - Bologna - 1936’" .
+<https://n2t.net/ark:/27023/f11d5611bd8cd7b22d7f7a2810a0b258> <https://colonialcollections.nl/schema#inscription> "workshop stamp: ‘Armando Baldinelli - Bologna - 1936’" .
 <https://n2t.net/ark:/27023/f11d5611bd8cd7b22d7f7a2810a0b258> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f11d5611bd8cd7b22d7f7a2810a0b258> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f11d5611bd8cd7b22d7f7a2810a0b258> <https://colonialcollections.nl/schema#name> "Ex libris van Gino Sabattini" .
@@ -1151,8 +1151,8 @@
 <https://n2t.net/ark:/27023/f11e8778a4c0b10aad87cd57f4a13bf5> <https://colonialcollections.nl/schema#yearCreatedStart> "1975"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <https://colonialcollections.nl/schema#additionalType_en> "photograph"@en .
-<https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <https://colonialcollections.nl/schema#additionalType_nl> "albumblad"@nl .
 <https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
+<https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <https://colonialcollections.nl/schema#additionalType_nl> "albumblad"@nl .
 <https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <https://colonialcollections.nl/schema#countryCreated_en> "South Africa"@en .
 <https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <https://colonialcollections.nl/schema#countryCreated_nl> "Zuid-Afrika"@nl .
 <https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <https://colonialcollections.nl/schema#creator> "Willem Jacob van den Berg"@en .
@@ -1162,16 +1162,16 @@
 <https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <https://colonialcollections.nl/schema#locationCreated> "Shewasaulu" .
 <https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <https://colonialcollections.nl/schema#material_en> "baryta paper"@en .
 <https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
-<https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <https://colonialcollections.nl/schema#material_nl> "barietpapier"@nl .
 <https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
+<https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <https://colonialcollections.nl/schema#material_nl> "barietpapier"@nl .
 <https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <https://colonialcollections.nl/schema#name> "Hond bij het woonhuis van Willem van den Berg in Shewasaulu, Zuid-Afrika" .
 <https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
 <https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <https://colonialcollections.nl/schema#yearCreatedEnd> "1967"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f11f608e8f4d0105fdd26b4c39eb104b> <https://colonialcollections.nl/schema#yearCreatedStart> "1967"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f121d98937445002fe971227a219018f> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
-<https://n2t.net/ark:/27023/f121d98937445002fe971227a219018f> <https://colonialcollections.nl/schema#additionalType_en> "print"@en .
 <https://n2t.net/ark:/27023/f121d98937445002fe971227a219018f> <https://colonialcollections.nl/schema#additionalType_en> "cartoon"@en .
+<https://n2t.net/ark:/27023/f121d98937445002fe971227a219018f> <https://colonialcollections.nl/schema#additionalType_en> "print"@en .
 <https://n2t.net/ark:/27023/f121d98937445002fe971227a219018f> <https://colonialcollections.nl/schema#additionalType_nl> "prent"@nl .
 <https://n2t.net/ark:/27023/f121d98937445002fe971227a219018f> <https://colonialcollections.nl/schema#additionalType_nl> "spotprent"@nl .
 <https://n2t.net/ark:/27023/f121d98937445002fe971227a219018f> <https://colonialcollections.nl/schema#description> "Twee Engelse militairen verschuilen zich achter een berg van telegrammen en rapporten voor de Britse publieke opinie over de annexatie van Transvaal en de slavenhandel. Onderdeel van de serie van elf spotprenten op de Britse annexatie van Transvaal in 1877" .
@@ -1191,14 +1191,14 @@
 <https://n2t.net/ark:/27023/f1247bf7f86ccaaaa6de412f7305a7ec> <https://colonialcollections.nl/schema#countryCreated_en> "Indonesia"@en .
 <https://n2t.net/ark:/27023/f1247bf7f86ccaaaa6de412f7305a7ec> <https://colonialcollections.nl/schema#countryCreated_nl> "Indonesië"@nl .
 <https://n2t.net/ark:/27023/f1247bf7f86ccaaaa6de412f7305a7ec> <https://colonialcollections.nl/schema#identifier> "RP-T-1999-90" .
-<https://n2t.net/ark:/27023/f1247bf7f86ccaaaa6de412f7305a7ec> <https://colonialcollections.nl/schema#inscription> "datum, linksonder (onder annotatie): ‘12 Feb. / 1836’" .
 <https://n2t.net/ark:/27023/f1247bf7f86ccaaaa6de412f7305a7ec> <https://colonialcollections.nl/schema#inscription> "date: ‘12 Feb. / 1836’" .
 <https://n2t.net/ark:/27023/f1247bf7f86ccaaaa6de412f7305a7ec> <https://colonialcollections.nl/schema#inscription> "annotatie, recto linksonder de voorstelling op uitgepaarde strook wit: ‘Laan van Tankil [Tangkil] naar Cheribon [Cirebon]’" .
+<https://n2t.net/ark:/27023/f1247bf7f86ccaaaa6de412f7305a7ec> <https://colonialcollections.nl/schema#inscription> "datum, linksonder (onder annotatie): ‘12 Feb. / 1836’" .
 <https://n2t.net/ark:/27023/f1247bf7f86ccaaaa6de412f7305a7ec> <https://colonialcollections.nl/schema#inscription> "annotation: ‘Laan van Tankil [Tangkil] naar Cheribon [Cirebon]’" .
 <https://n2t.net/ark:/27023/f1247bf7f86ccaaaa6de412f7305a7ec> <https://colonialcollections.nl/schema#locationCreated> "West Java" .
-<https://n2t.net/ark:/27023/f1247bf7f86ccaaaa6de412f7305a7ec> <https://colonialcollections.nl/schema#material_en> "watercolor (paint)"@en .
 <https://n2t.net/ark:/27023/f1247bf7f86ccaaaa6de412f7305a7ec> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f1247bf7f86ccaaaa6de412f7305a7ec> <https://colonialcollections.nl/schema#material_en> "pencil"@en .
+<https://n2t.net/ark:/27023/f1247bf7f86ccaaaa6de412f7305a7ec> <https://colonialcollections.nl/schema#material_en> "watercolor (paint)"@en .
 <https://n2t.net/ark:/27023/f1247bf7f86ccaaaa6de412f7305a7ec> <https://colonialcollections.nl/schema#material_nl> "waterverf"@nl .
 <https://n2t.net/ark:/27023/f1247bf7f86ccaaaa6de412f7305a7ec> <https://colonialcollections.nl/schema#material_nl> "potlood"@nl .
 <https://n2t.net/ark:/27023/f1247bf7f86ccaaaa6de412f7305a7ec> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
@@ -1239,10 +1239,10 @@
 <https://n2t.net/ark:/27023/f12e37cb46341a8dee5d0d8a6b485a98> <https://colonialcollections.nl/schema#description> "De maha mudaliyar vormde de schakel tussen het Nederlands bestuur en de lokale bevolking en speelde een belangrijke rol bij de contacten met het hof van Kandy, onder meer als tolk. Mogelijk gaat het om een portret van Nicolas Dias Abayasinha Amarasekera. H" .
 <https://n2t.net/ark:/27023/f12e37cb46341a8dee5d0d8a6b485a98> <https://colonialcollections.nl/schema#identifier> "NG-2016-10" .
 <https://n2t.net/ark:/27023/f12e37cb46341a8dee5d0d8a6b485a98> <https://colonialcollections.nl/schema#material_en> "gilding (material)"@en .
-<https://n2t.net/ark:/27023/f12e37cb46341a8dee5d0d8a6b485a98> <https://colonialcollections.nl/schema#material_en> "ivory"@en .
 <https://n2t.net/ark:/27023/f12e37cb46341a8dee5d0d8a6b485a98> <https://colonialcollections.nl/schema#material_en> "paint (coating)"@en .
-<https://n2t.net/ark:/27023/f12e37cb46341a8dee5d0d8a6b485a98> <https://colonialcollections.nl/schema#material_nl> "verf"@nl .
+<https://n2t.net/ark:/27023/f12e37cb46341a8dee5d0d8a6b485a98> <https://colonialcollections.nl/schema#material_en> "ivory"@en .
 <https://n2t.net/ark:/27023/f12e37cb46341a8dee5d0d8a6b485a98> <https://colonialcollections.nl/schema#material_nl> "verguldsel"@nl .
+<https://n2t.net/ark:/27023/f12e37cb46341a8dee5d0d8a6b485a98> <https://colonialcollections.nl/schema#material_nl> "verf"@nl .
 <https://n2t.net/ark:/27023/f12e37cb46341a8dee5d0d8a6b485a98> <https://colonialcollections.nl/schema#material_nl> "ivoor"@nl .
 <https://n2t.net/ark:/27023/f12e37cb46341a8dee5d0d8a6b485a98> <https://colonialcollections.nl/schema#name> "Ivoren figuur waarschijnlijk voorstellende de maha mudaliyar, hoofd van de Porta in  Sri Lanka" .
 <https://n2t.net/ark:/27023/f12e37cb46341a8dee5d0d8a6b485a98> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
@@ -1252,21 +1252,21 @@
 <https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#additionalType_en> "carte-de-visite"@en .
 <https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#additionalType_en> "photograph"@en .
-<https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#additionalType_nl> "carte-de-visite"@nl .
 <https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
+<https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#additionalType_nl> "carte-de-visite"@nl .
 <https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#creator> "Woodbury & Page"@nl .
 <https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#description> "Staande man tussen twee in kleermakerszit zittende mannen." .
 <https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#identifier> "RP-F-2016-136-234" .
-<https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#inscription> "naam, verso midden, gedrukt: ‘WOODBURY & PAGE / PHOTOGRAPHERS / JAVA.’" .
-<https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#inscription> "nummer, verso rechtsboven, potlood: ‘B2’" .
 <https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#inscription> "name: ‘WOODBURY & PAGE / PHOTOGRAPHERS / JAVA.’" .
-<https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#inscription> "inscription: ‘R.A.A. Prawiradiredja / regent Cianjur / 1864-1912’" .
 <https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#inscription> "opschrift, verso onder, potlood: ‘R.A.A. Prawiradiredja / regent Cianjur / 1864-1912’" .
+<https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#inscription> "naam, verso midden, gedrukt: ‘WOODBURY & PAGE / PHOTOGRAPHERS / JAVA.’" .
+<https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#inscription> "inscription: ‘R.A.A. Prawiradiredja / regent Cianjur / 1864-1912’" .
 <https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#inscription> "number: ‘B2’" .
-<https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
+<https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#inscription> "nummer, verso rechtsboven, potlood: ‘B2’" .
 <https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
-<https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
+<https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
+<https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#name> "Portret van R.A.A. Prawiradiredja, regent van Cianjur" .
 <https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f131f5eee398d28fa91141a1e3a62f61> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
@@ -1279,14 +1279,14 @@
 <https://n2t.net/ark:/27023/f134d1ad53f0df01c6a6d78ba19f8a45> <https://colonialcollections.nl/schema#additionalType_nl> "bladzijde"@nl .
 <https://n2t.net/ark:/27023/f134d1ad53f0df01c6a6d78ba19f8a45> <https://colonialcollections.nl/schema#countryCreated_en> "The Netherlands"@en .
 <https://n2t.net/ark:/27023/f134d1ad53f0df01c6a6d78ba19f8a45> <https://colonialcollections.nl/schema#countryCreated_nl> "Nederland"@nl .
-<https://n2t.net/ark:/27023/f134d1ad53f0df01c6a6d78ba19f8a45> <https://colonialcollections.nl/schema#creator> "Friedrich Carel Hisgen"@nl .
+<https://n2t.net/ark:/27023/f134d1ad53f0df01c6a6d78ba19f8a45> <https://colonialcollections.nl/schema#creator> "Friedrich Carel Hisgen"@en .
 <https://n2t.net/ark:/27023/f134d1ad53f0df01c6a6d78ba19f8a45> <https://colonialcollections.nl/schema#creator> "Roland Napoleon Bonaparte"@nl .
 <https://n2t.net/ark:/27023/f134d1ad53f0df01c6a6d78ba19f8a45> <https://colonialcollections.nl/schema#creator> "Roland Napoleon Bonaparte"@en .
-<https://n2t.net/ark:/27023/f134d1ad53f0df01c6a6d78ba19f8a45> <https://colonialcollections.nl/schema#creator> "Friedrich Carel Hisgen"@en .
+<https://n2t.net/ark:/27023/f134d1ad53f0df01c6a6d78ba19f8a45> <https://colonialcollections.nl/schema#creator> "Friedrich Carel Hisgen"@nl .
 <https://n2t.net/ark:/27023/f134d1ad53f0df01c6a6d78ba19f8a45> <https://colonialcollections.nl/schema#description> "Portret van Richard Mazer, een Surinaamse man van Afrikaanse en Europese oorsprong, gefotografeerd op de Internationale Koloniale en Uitvoerhandel Tentoonstelling, Amsterdam 1883." .
 <https://n2t.net/ark:/27023/f134d1ad53f0df01c6a6d78ba19f8a45> <https://colonialcollections.nl/schema#identifier> "RP-F-1994-12-65" .
-<https://n2t.net/ark:/27023/f134d1ad53f0df01c6a6d78ba19f8a45> <https://colonialcollections.nl/schema#inscription> "inscription: ‘Collection du Prince Roland Bonaparte/ Phototypie Roche’" .
 <https://n2t.net/ark:/27023/f134d1ad53f0df01c6a6d78ba19f8a45> <https://colonialcollections.nl/schema#inscription> "opschrift, recto, gedrukt: ‘Collection du Prince Roland Bonaparte/ Phototypie Roche’" .
+<https://n2t.net/ark:/27023/f134d1ad53f0df01c6a6d78ba19f8a45> <https://colonialcollections.nl/schema#inscription> "inscription: ‘Collection du Prince Roland Bonaparte/ Phototypie Roche’" .
 <https://n2t.net/ark:/27023/f134d1ad53f0df01c6a6d78ba19f8a45> <https://colonialcollections.nl/schema#locationCreated> "Amsterdam"@nl .
 <https://n2t.net/ark:/27023/f134d1ad53f0df01c6a6d78ba19f8a45> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f134d1ad53f0df01c6a6d78ba19f8a45> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
@@ -1364,8 +1364,8 @@
 <https://n2t.net/ark:/27023/f158a3020e3c5529d6e7d19e342610fa> <https://colonialcollections.nl/schema#additionalType_en> "photograph"@en .
 <https://n2t.net/ark:/27023/f158a3020e3c5529d6e7d19e342610fa> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
 <https://n2t.net/ark:/27023/f158a3020e3c5529d6e7d19e342610fa> <https://colonialcollections.nl/schema#identifier> "RP-F-2003-109" .
-<https://n2t.net/ark:/27023/f158a3020e3c5529d6e7d19e342610fa> <https://colonialcollections.nl/schema#inscription> "opschrift, verso, handgeschreven: ‘Sandel’" .
 <https://n2t.net/ark:/27023/f158a3020e3c5529d6e7d19e342610fa> <https://colonialcollections.nl/schema#inscription> "inscription: ‘Sandel’" .
+<https://n2t.net/ark:/27023/f158a3020e3c5529d6e7d19e342610fa> <https://colonialcollections.nl/schema#inscription> "opschrift, verso, handgeschreven: ‘Sandel’" .
 <https://n2t.net/ark:/27023/f158a3020e3c5529d6e7d19e342610fa> <https://colonialcollections.nl/schema#material_en> "paper"@en .
 <https://n2t.net/ark:/27023/f158a3020e3c5529d6e7d19e342610fa> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
 <https://n2t.net/ark:/27023/f158a3020e3c5529d6e7d19e342610fa> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
@@ -1378,8 +1378,8 @@
 <https://n2t.net/ark:/27023/f15fad5be5139bd3b132a96ba94679e1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/f15fad5be5139bd3b132a96ba94679e1> <https://colonialcollections.nl/schema#additionalType_en> "photograph"@en .
 <https://n2t.net/ark:/27023/f15fad5be5139bd3b132a96ba94679e1> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
-<https://n2t.net/ark:/27023/f15fad5be5139bd3b132a96ba94679e1> <https://colonialcollections.nl/schema#creator> "T. Kaneo"@en .
 <https://n2t.net/ark:/27023/f15fad5be5139bd3b132a96ba94679e1> <https://colonialcollections.nl/schema#creator> "T. Kaneo"@nl .
+<https://n2t.net/ark:/27023/f15fad5be5139bd3b132a96ba94679e1> <https://colonialcollections.nl/schema#creator> "T. Kaneo"@en .
 <https://n2t.net/ark:/27023/f15fad5be5139bd3b132a96ba94679e1> <https://colonialcollections.nl/schema#description> "De hoofdredacteur van de Deli Courant zittend achter een bureau in zijn privékantoor. Onderdeel van een groep van 18 foto's uit 1921 binnen de groep van 49 losse zwart-wit foto's van verschillend formaat over de uitgeverij en drukkerij van de krant Deli Co" .
 <https://n2t.net/ark:/27023/f15fad5be5139bd3b132a96ba94679e1> <https://colonialcollections.nl/schema#identifier> "NG-1990-14-24" .
 <https://n2t.net/ark:/27023/f15fad5be5139bd3b132a96ba94679e1> <https://colonialcollections.nl/schema#inscription> "opschrift, verso, handgeschreven: ‘Privé Kantoor Hoofd Redacteur’" .
@@ -1415,8 +1415,8 @@
 <https://n2t.net/ark:/27023/f16158173187451e7b705220d98a38b2> <https://colonialcollections.nl/schema#identifier> "RP-F-2016-136-695-13" .
 <https://n2t.net/ark:/27023/f16158173187451e7b705220d98a38b2> <https://colonialcollections.nl/schema#material_en> "roll film"@en .
 <https://n2t.net/ark:/27023/f16158173187451e7b705220d98a38b2> <https://colonialcollections.nl/schema#material_en> "plastic"@en .
-<https://n2t.net/ark:/27023/f16158173187451e7b705220d98a38b2> <https://colonialcollections.nl/schema#material_nl> "rolfilm"@nl .
 <https://n2t.net/ark:/27023/f16158173187451e7b705220d98a38b2> <https://colonialcollections.nl/schema#material_nl> "kunststof"@nl .
+<https://n2t.net/ark:/27023/f16158173187451e7b705220d98a38b2> <https://colonialcollections.nl/schema#material_nl> "rolfilm"@nl .
 <https://n2t.net/ark:/27023/f16158173187451e7b705220d98a38b2> <https://colonialcollections.nl/schema#name> "Norbert van den Berg bij een lemen huis in Zuid-Afrika" .
 <https://n2t.net/ark:/27023/f16158173187451e7b705220d98a38b2> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f16158173187451e7b705220d98a38b2> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
@@ -1455,8 +1455,8 @@
 <https://n2t.net/ark:/27023/f165f459d526a757bdc1e412723fd623> <https://colonialcollections.nl/schema#locationCreated> "Kelet" .
 <https://n2t.net/ark:/27023/f165f459d526a757bdc1e412723fd623> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
 <https://n2t.net/ark:/27023/f165f459d526a757bdc1e412723fd623> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
-<https://n2t.net/ark:/27023/f165f459d526a757bdc1e412723fd623> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f165f459d526a757bdc1e412723fd623> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
+<https://n2t.net/ark:/27023/f165f459d526a757bdc1e412723fd623> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f165f459d526a757bdc1e412723fd623> <https://colonialcollections.nl/schema#name> "Leprozenkolonie Danaradja: gebouwen" .
 <https://n2t.net/ark:/27023/f165f459d526a757bdc1e412723fd623> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f165f459d526a757bdc1e412723fd623> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
@@ -1466,15 +1466,15 @@
 <https://n2t.net/ark:/27023/f169cd9203f1f9a4761347d107fb157d> <https://colonialcollections.nl/schema#additionalType_en> "photograph"@en .
 <https://n2t.net/ark:/27023/f169cd9203f1f9a4761347d107fb157d> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
 <https://n2t.net/ark:/27023/f169cd9203f1f9a4761347d107fb157d> <https://colonialcollections.nl/schema#additionalType_nl> "albumblad"@nl .
-<https://n2t.net/ark:/27023/f169cd9203f1f9a4761347d107fb157d> <https://colonialcollections.nl/schema#description> "Albumblad met 5 foto's. De meest interessante is een foto, middenonder, van een verwoeste rubberfabriek, met op de achterzijde het opschrift: Door bende vernielde rubberfabriek. Blad in het album getiteld Ter herinnering aan mijn diensttijd overzee, over d" .
 <https://n2t.net/ark:/27023/f169cd9203f1f9a4761347d107fb157d> <https://colonialcollections.nl/schema#description> "Albumblad met vijf foto's van een knielende Nederlandse militair, landschappen en van een verwoeste rubberfabriek, met op de achterzijde het opschrift 'Door bende vernielde rubberfabriek'. Onderdeel van het fotoalbum 'Ter herinnering aan mijn diensttijd ov" .
+<https://n2t.net/ark:/27023/f169cd9203f1f9a4761347d107fb157d> <https://colonialcollections.nl/schema#description> "Albumblad met 5 foto's. De meest interessante is een foto, middenonder, van een verwoeste rubberfabriek, met op de achterzijde het opschrift: Door bende vernielde rubberfabriek. Blad in het album getiteld Ter herinnering aan mijn diensttijd overzee, over d" .
 <https://n2t.net/ark:/27023/f169cd9203f1f9a4761347d107fb157d> <https://colonialcollections.nl/schema#identifier> "NG-2010-42-15" .
 <https://n2t.net/ark:/27023/f169cd9203f1f9a4761347d107fb157d> <https://colonialcollections.nl/schema#inscription> "inscription" .
 <https://n2t.net/ark:/27023/f169cd9203f1f9a4761347d107fb157d> <https://colonialcollections.nl/schema#inscription> "opschrift, verso's van de foto's, handschrift in pen in grijs" .
 <https://n2t.net/ark:/27023/f169cd9203f1f9a4761347d107fb157d> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
 <https://n2t.net/ark:/27023/f169cd9203f1f9a4761347d107fb157d> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
-<https://n2t.net/ark:/27023/f169cd9203f1f9a4761347d107fb157d> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f169cd9203f1f9a4761347d107fb157d> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
+<https://n2t.net/ark:/27023/f169cd9203f1f9a4761347d107fb157d> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f169cd9203f1f9a4761347d107fb157d> <https://colonialcollections.nl/schema#name> "Verwoeste fabriek en landschappen" .
 <https://n2t.net/ark:/27023/f169cd9203f1f9a4761347d107fb157d> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f169cd9203f1f9a4761347d107fb157d> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
@@ -1502,12 +1502,12 @@
 <https://n2t.net/ark:/27023/f16b9fa83c74e85f56be77103bf3fb7f> <https://colonialcollections.nl/schema#identifier> "RP-T-1949-675-15" .
 <https://n2t.net/ark:/27023/f16b9fa83c74e85f56be77103bf3fb7f> <https://colonialcollections.nl/schema#inscription> "annotatie, handgeschreven: ‘jongetje met/ fakkel 't lichtst’" .
 <https://n2t.net/ark:/27023/f16b9fa83c74e85f56be77103bf3fb7f> <https://colonialcollections.nl/schema#inscription> "annotation: ‘jongetje met/ fakkel 't lichtst’" .
-<https://n2t.net/ark:/27023/f16b9fa83c74e85f56be77103bf3fb7f> <https://colonialcollections.nl/schema#material_en> "chalk"@en .
 <https://n2t.net/ark:/27023/f16b9fa83c74e85f56be77103bf3fb7f> <https://colonialcollections.nl/schema#material_en> "paper"@en .
+<https://n2t.net/ark:/27023/f16b9fa83c74e85f56be77103bf3fb7f> <https://colonialcollections.nl/schema#material_en> "chalk"@en .
 <https://n2t.net/ark:/27023/f16b9fa83c74e85f56be77103bf3fb7f> <https://colonialcollections.nl/schema#material_en> "watercolor (paint)"@en .
-<https://n2t.net/ark:/27023/f16b9fa83c74e85f56be77103bf3fb7f> <https://colonialcollections.nl/schema#material_nl> "krijt"@nl .
-<https://n2t.net/ark:/27023/f16b9fa83c74e85f56be77103bf3fb7f> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
 <https://n2t.net/ark:/27023/f16b9fa83c74e85f56be77103bf3fb7f> <https://colonialcollections.nl/schema#material_nl> "waterverf"@nl .
+<https://n2t.net/ark:/27023/f16b9fa83c74e85f56be77103bf3fb7f> <https://colonialcollections.nl/schema#material_nl> "papier (materiaal)"@nl .
+<https://n2t.net/ark:/27023/f16b9fa83c74e85f56be77103bf3fb7f> <https://colonialcollections.nl/schema#material_nl> "krijt"@nl .
 <https://n2t.net/ark:/27023/f16b9fa83c74e85f56be77103bf3fb7f> <https://colonialcollections.nl/schema#name> "Jongen met een fakkel bij een houtvuur" .
 <https://n2t.net/ark:/27023/f16b9fa83c74e85f56be77103bf3fb7f> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f16b9fa83c74e85f56be77103bf3fb7f> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
@@ -1523,8 +1523,8 @@
 <https://n2t.net/ark:/27023/f16e381e00202f494e29fdf45201628e> <https://colonialcollections.nl/schema#inscription> "opschrift, verso's van de foto's, handschrift in pen in zwart" .
 <https://n2t.net/ark:/27023/f16e381e00202f494e29fdf45201628e> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
 <https://n2t.net/ark:/27023/f16e381e00202f494e29fdf45201628e> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
-<https://n2t.net/ark:/27023/f16e381e00202f494e29fdf45201628e> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f16e381e00202f494e29fdf45201628e> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
+<https://n2t.net/ark:/27023/f16e381e00202f494e29fdf45201628e> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
 <https://n2t.net/ark:/27023/f16e381e00202f494e29fdf45201628e> <https://colonialcollections.nl/schema#name> "Theefabriek" .
 <https://n2t.net/ark:/27023/f16e381e00202f494e29fdf45201628e> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f16e381e00202f494e29fdf45201628e> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
@@ -1561,10 +1561,10 @@
 <https://n2t.net/ark:/27023/f17a90e1a5374e92b5e21a88d36252ad> <https://colonialcollections.nl/schema#description> "Map met twaalf omslagen met losse prenten en tekstbladen." .
 <https://n2t.net/ark:/27023/f17a90e1a5374e92b5e21a88d36252ad> <https://colonialcollections.nl/schema#identifier> "RP-P-2016-2260" .
 <https://n2t.net/ark:/27023/f17a90e1a5374e92b5e21a88d36252ad> <https://colonialcollections.nl/schema#locationCreated> "Amsterdam"@nl .
-<https://n2t.net/ark:/27023/f17a90e1a5374e92b5e21a88d36252ad> <https://colonialcollections.nl/schema#material_en> "linen (material)"@en .
 <https://n2t.net/ark:/27023/f17a90e1a5374e92b5e21a88d36252ad> <https://colonialcollections.nl/schema#material_en> "cardboard"@en .
-<https://n2t.net/ark:/27023/f17a90e1a5374e92b5e21a88d36252ad> <https://colonialcollections.nl/schema#material_nl> "linnen"@nl .
+<https://n2t.net/ark:/27023/f17a90e1a5374e92b5e21a88d36252ad> <https://colonialcollections.nl/schema#material_en> "linen (material)"@en .
 <https://n2t.net/ark:/27023/f17a90e1a5374e92b5e21a88d36252ad> <https://colonialcollections.nl/schema#material_nl> "karton"@nl .
+<https://n2t.net/ark:/27023/f17a90e1a5374e92b5e21a88d36252ad> <https://colonialcollections.nl/schema#material_nl> "linnen"@nl .
 <https://n2t.net/ark:/27023/f17a90e1a5374e92b5e21a88d36252ad> <https://colonialcollections.nl/schema#name> "Map voor: Gezigten uit Neêrlands Indië" .
 <https://n2t.net/ark:/27023/f17a90e1a5374e92b5e21a88d36252ad> <https://colonialcollections.nl/schema#publisher_en> "Rijksmuseum Amsterdam"@en .
 <https://n2t.net/ark:/27023/f17a90e1a5374e92b5e21a88d36252ad> <https://colonialcollections.nl/schema#publisher_nl> "Rijksmuseum Amsterdam"@nl .
@@ -1575,8 +1575,8 @@
 <https://n2t.net/ark:/27023/f17c3103bbb563d9d129d05f4a0fbed8> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
 <https://n2t.net/ark:/27023/f17c3103bbb563d9d129d05f4a0fbed8> <https://colonialcollections.nl/schema#description> "Het logeergebouw bij de Rechtschool te Weltevreden. Onderdeel van het fotoalbum van de Eerste Waterstaatsafdeling op West-Java 22 maart 1915 - 30 juli 1919." .
 <https://n2t.net/ark:/27023/f17c3103bbb563d9d129d05f4a0fbed8> <https://colonialcollections.nl/schema#identifier> "NG-1994-7-20" .
-<https://n2t.net/ark:/27023/f17c3103bbb563d9d129d05f4a0fbed8> <https://colonialcollections.nl/schema#inscription> "inscription: ‘Logeergebouw Rechtschool Weltevreden’" .
 <https://n2t.net/ark:/27023/f17c3103bbb563d9d129d05f4a0fbed8> <https://colonialcollections.nl/schema#inscription> "opschrift, onder de foto, gedrukt: ‘Logeergebouw Rechtschool Weltevreden’" .
+<https://n2t.net/ark:/27023/f17c3103bbb563d9d129d05f4a0fbed8> <https://colonialcollections.nl/schema#inscription> "inscription: ‘Logeergebouw Rechtschool Weltevreden’" .
 <https://n2t.net/ark:/27023/f17c3103bbb563d9d129d05f4a0fbed8> <https://colonialcollections.nl/schema#material_en> "photographic support"@en .
 <https://n2t.net/ark:/27023/f17c3103bbb563d9d129d05f4a0fbed8> <https://colonialcollections.nl/schema#material_nl> "fotodrager"@nl .
 <https://n2t.net/ark:/27023/f17c3103bbb563d9d129d05f4a0fbed8> <https://colonialcollections.nl/schema#name> "Logeergebouw Rechtschool Weltevreden" .
@@ -1586,8 +1586,8 @@
 <https://n2t.net/ark:/27023/f17c3103bbb563d9d129d05f4a0fbed8> <https://colonialcollections.nl/schema#yearCreatedStart> "1918"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://n2t.net/ark:/27023/f17e13a0e025ffab9a61ab786bfdeb0e> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://colonialcollections.nl/schema#HeritageObject> .
 <https://n2t.net/ark:/27023/f17e13a0e025ffab9a61ab786bfdeb0e> <https://colonialcollections.nl/schema#additionalType_en> "photograph"@en .
-<https://n2t.net/ark:/27023/f17e13a0e025ffab9a61ab786bfdeb0e> <https://colonialcollections.nl/schema#additionalType_nl> "albumblad"@nl .
 <https://n2t.net/ark:/27023/f17e13a0e025ffab9a61ab786bfdeb0e> <https://colonialcollections.nl/schema#additionalType_nl> "foto"@nl .
+<https://n2t.net/ark:/27023/f17e13a0e025ffab9a61ab786bfdeb0e> <https://colonialcollections.nl/schema#additionalType_nl> "albumblad"@nl .
 <https://n2t.net/ark:/27023/f17e13a0e025ffab9a61ab786bfdeb0e> <https://colonialcollections.nl/schema#description> "Blad met zes foto's van bouwrijp gemaakte akkers met jonge aanplant van rubberbomen en de administrateurswoning. Eind 1913. Onder de foto's etiketten met onderschriften. Onderdeel van het fotoalbum over de plantages Brussel en Pernantian van de Sumatra Cao" .
 <https://n2t.net/ark:/27023/f17e13a0e025ffab9a61ab786bfdeb0e> <https://colonialcollections.nl/schema#identifier> "NG-1992-4-1-7" .
 <https://n2t.net/ark:/27023/f17e13a0e025ffab9a61ab786bfdeb0e> <https://colonialcollections.nl/schema#inscription> "inscription" .
